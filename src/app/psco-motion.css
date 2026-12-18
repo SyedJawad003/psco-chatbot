@@ -1,0 +1,354 @@
+.psco-reveal {
+  opacity: 0;
+  transform: translate3d(0, 24px, 0) scale(.99);
+  filter: blur(2px);
+  transition:
+    opacity .65s ease var(--psco-reveal-delay, 0ms),
+    transform .7s cubic-bezier(.2, .75, .25, 1) var(--psco-reveal-delay, 0ms),
+    filter .65s ease var(--psco-reveal-delay, 0ms);
+}
+
+.psco-reveal.is-visible {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+.hero-orbit,
+.directory-hero::after {
+  transform-style: preserve-3d;
+  animation: psco-orbit-float 15s ease-in-out infinite;
+}
+
+.directory-hero::after {
+  animation-duration: 19s;
+}
+
+@keyframes psco-orbit-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: translate3d(-15px, -18px, 0) rotate(10deg) scale(1.04);
+  }
+}
+
+.psco-glass main :is([class$="-card"], .glass, .platform-card, .stat-card) {
+  transform-style: preserve-3d;
+  transition:
+    transform .32s cubic-bezier(.2, .75, .25, 1),
+    box-shadow .32s ease,
+    border-color .2s ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .psco-glass main :is([class$="-card"], .glass, .platform-card, .stat-card):hover {
+    transform: perspective(1050px) translate3d(0, -5px, 10px) rotateX(.7deg);
+    box-shadow: 0 18px 36px rgb(23 51 79 / 15%);
+  }
+}
+
+.psco-glass main.home-page {
+  --home-lavender: linear-gradient(140deg, #f8fcff 0%, #e6f3ff 100%);
+  --home-ink: #10345f;
+  background: linear-gradient(180deg, #edf7ff 0%, #e7f3ff 55%, #f8fbff 100%);
+}
+
+.psco-glass main.home-page .psco-hero {
+  isolation: isolate;
+  background: #dcedff;
+}
+
+.psco-glass main.home-page .psco-hero::after {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background: url("/images/psco-hero-background.png") 50% center / cover no-repeat;
+  content: "";
+  pointer-events: none;
+}
+
+.psco-glass main.home-page .psco-hero .hero-orbit {
+  z-index: 0;
+  opacity: 0;
+}
+
+.psco-glass main.home-page .psco-hero h1 .accent {
+  color: #e51d2a;
+  -webkit-text-fill-color: #e51d2a;
+}
+
+.psco-glass .desktop-sidebar.psco-sidebar {
+  border-right-color: #d5e8fb;
+  background: linear-gradient(180deg, #fff 0%, #f1f8ff 100%);
+}
+
+.psco-glass .desktop-sidebar .sidebar-link,
+.psco-glass .desktop-sidebar .sidebar-label,
+.psco-glass .desktop-sidebar .sidebar-bottom > p {
+  color: #123961;
+}
+
+.psco-glass .desktop-sidebar .sidebar-link.is-active {
+  border-left: 3px solid #3986d4;
+  background: linear-gradient(110deg, #dceeff 0%, #f5faff 100%);
+  box-shadow: 0 5px 14px rgb(36 113 190 / 13%);
+}
+
+.psco-glass .desktop-sidebar .sidebar-bottom {
+  position: relative;
+  min-height: 112px;
+  gap: 8px;
+  overflow: hidden;
+  padding: 11px 8px 8px;
+  border: 1px solid rgb(182 215 245 / 65%);
+  border-radius: 13px;
+  background:
+    linear-gradient(180deg, #fff 0%, rgb(255 255 255 / 82%) 35%, rgb(255 255 255 / 5%) 100%),
+    url("/images/psco-sidebar-background.png") center bottom / 100% auto no-repeat;
+}
+
+.psco-glass .desktop-sidebar .sidebar-rule,
+.psco-glass .desktop-sidebar .sidebar-bottom > p {
+  position: relative;
+  z-index: 1;
+}
+
+.psco-glass .desktop-sidebar .sidebar-rule {
+  background: #2585d5;
+}
+
+.psco-glass .desktop-topbar.psco-topbar {
+  border-bottom-color: #164c7d;
+  background: #062d56;
+  color: #f4f9ff;
+}
+
+.psco-glass .desktop-topbar.psco-topbar :is(a, nav a) {
+  color: #f4f9ff;
+}
+
+.psco-glass .desktop-topbar.psco-topbar :is(a, nav a):hover {
+  color: #9ed5ff;
+}
+
+@media (max-width: 700px) {
+  .psco-glass main.home-page .psco-hero::after {
+    background-position: 42% center;
+  }
+}
+
+.psco-glass main.home-page .products-section {
+  margin-top: 12px;
+  padding: 8px 10px 12px;
+  border: 1px solid rgb(185 215 245 / 48%);
+  border-radius: 18px;
+  background: linear-gradient(115deg, rgb(211 232 255 / 82%), rgb(239 248 255 / 92%));
+}
+
+.psco-glass main.home-page .products-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.psco-glass main.home-page .products-section > .products-heading > h2 {
+  margin: 0;
+  color: #153c70;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -.035em;
+}
+
+.psco-glass main.home-page .products-explore-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #1557b7;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.psco-glass main.home-page .products-explore-link span {
+  color: inherit;
+  font-size: 17px;
+  line-height: 1;
+  transition: transform .2s ease;
+}
+
+.psco-glass main.home-page .products-explore-link:hover span {
+  transform: translateX(4px);
+}
+
+.psco-glass main.home-page .products-grid {
+  gap: 14px;
+}
+
+.psco-glass main.home-page .products-grid > .platform-card {
+  position: relative;
+  isolation: isolate;
+  min-height: 82px;
+  gap: 0;
+  overflow: hidden;
+  padding: 10px 14px 10px 15px;
+  border: 1px solid #d5e6f8 !important;
+  border-radius: 19px;
+  background: #fff !important;
+  box-shadow: 0 9px 20px rgb(34 91 151 / 10%) !important;
+  transition:
+    transform .25s cubic-bezier(.2, .75, .25, 1),
+    box-shadow .25s ease,
+    border-color .2s ease;
+}
+
+.psco-glass main.home-page .products-grid > .platform-card::before {
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  left: 0;
+  width: 43px;
+  height: 23px;
+  border-radius: 18px 0 20px;
+  background: linear-gradient(145deg, #1555a5 0 41%, #ed3440 43% 52%, transparent 54%);
+  content: "";
+  pointer-events: none;
+}
+
+.psco-glass main.home-page .products-grid > .platform-card::after {
+  position: absolute;
+  z-index: 0;
+  bottom: -44px;
+  left: -32px;
+  width: 130px;
+  height: 84px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgb(87 164 244 / 13%), transparent 72%);
+  content: "";
+  pointer-events: none;
+}
+
+.psco-glass main.home-page .products-grid > .platform-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.psco-glass main.home-page .products-grid > .platform-card .product-image {
+  width: 126px;
+  height: 48px;
+  flex: 0 0 126px;
+}
+
+.psco-glass main.home-page .products-grid > .platform-card .product-copy {
+  flex: 1 1 auto;
+  min-height: 42px;
+  gap: 2px;
+  padding-left: 14px;
+  border-left: 1px solid #d6e2f1;
+}
+
+.psco-glass main.home-page .products-grid > .platform-card .product-copy > strong {
+  color: #153c70 !important;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.psco-glass main.home-page .products-grid > .platform-card .product-copy > span {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  color: #4c6685 !important;
+  font-size: 9px;
+  line-height: 1.3;
+  text-overflow: clip;
+  white-space: normal;
+}
+
+.psco-glass main.home-page .products-grid > .platform-card .product-arrow {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  place-items: center;
+  margin-left: 10px;
+  border: 1px solid #d9eaff;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #f1f8ff, #dceeff);
+  color: #1762c1 !important;
+  font-size: 16px;
+  box-shadow: 0 3px 8px rgb(37 103 181 / 12%);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.psco-glass main.home-page .products-grid > .platform-card:hover {
+  transform: translateY(-3px);
+  border-color: #b6d6f7 !important;
+  background: #fff !important;
+  box-shadow: 0 14px 25px rgb(34 91 151 / 15%) !important;
+}
+
+.psco-glass main.home-page .products-grid > .platform-card:hover .product-arrow {
+  transform: translateX(2px);
+  box-shadow: 0 5px 12px rgb(37 103 181 / 18%);
+}
+
+@media (max-width: 700px) {
+  .psco-glass main.home-page .products-section {
+    padding: 9px;
+  }
+
+  .psco-glass main.home-page .products-heading {
+    flex-wrap: wrap;
+  }
+
+  .psco-glass main.home-page .products-grid {
+    gap: 8px;
+  }
+
+  .psco-glass main.home-page .products-grid > .platform-card {
+    min-height: 78px;
+    padding-right: 10px;
+    padding-left: 12px;
+  }
+
+  .psco-glass main.home-page .products-grid > .platform-card .product-image {
+    width: 104px;
+    flex-basis: 104px;
+  }
+
+  .psco-glass main.home-page .products-grid > .platform-card .product-copy {
+    padding-left: 10px;
+  }
+
+  .psco-glass main.home-page .products-grid > .platform-card .product-arrow {
+    width: 27px;
+    height: 27px;
+    flex-basis: 27px;
+    margin-left: 7px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .psco-reveal,
+  .psco-reveal.is-visible {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition: none !important;
+  }
+
+  .hero-orbit,
+  .directory-hero::after {
+    animation: none !important;
+  }
+
+  .psco-glass main :is([class$="-card"], .glass, .platform-card, .stat-card) {
+    transform: none !important;
+    transition: none !important;
+  }
+}

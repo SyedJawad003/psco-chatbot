@@ -1,0 +1,168 @@
+export type DoctorProfile = {
+  name: string;
+  slug: string;
+  membershipNumber: string;
+  designation: string;
+  specialty: string;
+  qualification: string;
+  hospitalAddress: string;
+  clinicAddress: string;
+};
+
+export const doctors: DoctorProfile[] = [
+  {
+    name: "Dr Abdul Qayum",
+    slug: "dr-abdul-qayum",
+    membershipNumber: "CO-245",
+    designation: "Medical Director and consultant oncologist",
+    specialty: "Medical Oncology",
+    qualification: "MCPS, MD.",
+    hospitalAddress: "Baitul Sukoon Cancer Hospital",
+    clinicAddress: "Not listed",
+  },
+  {
+    name: "Tanveer Ahmed Chatta",
+    slug: "tanveer-ahmed-chatta",
+    membershipNumber: "CO-119",
+    designation: "Consultant",
+    specialty: "Clinical Oncology",
+    qualification: "DMRT",
+    hospitalAddress: "Mayo Hospital Lahore",
+    clinicAddress: "Surgi-Med Hospital Lahore",
+  },
+  {
+    name: "Sobia Tabassum",
+    slug: "sobia-tabassum",
+    membershipNumber: "MO-034",
+    designation: "Sr. Instructor",
+    specialty: "Medical Oncology",
+    qualification: "FCPS",
+    hospitalAddress: "LNH",
+    clinicAddress: "Not listed",
+  },
+  {
+    name: "Prof. Ahmed Usman",
+    slug: "prof-ahmed-usman",
+    membershipNumber: "CO-006",
+    designation: "Professor (Retired)",
+    specialty: "Clinical Oncology",
+    qualification: "DMRT",
+    hospitalAddress:
+      "Town House No. 6, AlSafa Appartment, Begum Ayesha Aziz Road, Muslim Abad, Karachi",
+    clinicAddress: "Not listed",
+  },
+  {
+    name: "Naila Zahid",
+    slug: "naila-zahid",
+    membershipNumber: "MO-035",
+    designation: "Associate. Prof",
+    specialty: "Medical Oncology",
+    qualification: "Diplomat American Board",
+    hospitalAddress: "LNH",
+    clinicAddress: "Not listed",
+  },
+  {
+    name: "Lt. Col. Naeem Haider",
+    slug: "lt-col-naeem-haider",
+    membershipNumber: "CO-035",
+    designation: "Assistant Professor",
+    specialty: "Clinical Oncology",
+    qualification: "FCPS",
+    hospitalAddress: "Oncology Department; Combined Military Hospital; Rawalpindi",
+    clinicAddress: "Oncology Department; Combined Military Hospital; Rawalpindi",
+  },
+  {
+    name: "Gen. Naeem Naqi",
+    slug: "gen-naeem-naqi",
+    membershipNumber: "MO-002",
+    designation: "Professor",
+    specialty: "Medical Oncology",
+    qualification: "FCPS",
+    hospitalAddress: "CMH, Lahore",
+    clinicAddress: "CMH, Lahore",
+  },
+  {
+    name: "Dr.Sana Mehmood",
+    slug: "dr-sana-mehmood",
+    membershipNumber: "CO-189",
+    designation: "SMO",
+    specialty: "Radiation Oncology",
+    qualification: "MBBS,FCPS",
+    hospitalAddress: "AECH, NORI Hanna Road, G8/2 Islamabad",
+    clinicAddress: "AECH, NORI Hanna Road, G8/2 Islamabad",
+  },
+  {
+    name: "Dr.Qandeel Malik",
+    slug: "dr-qandeel-malik",
+    membershipNumber: "CO-191",
+    designation: "SR",
+    specialty: "Radiation Oncology",
+    qualification: "MBBS,FCPS",
+    hospitalAddress: "NORI Hanna Road, G8/2 Islamabad",
+    clinicAddress: "NORI Hanna Road, G8/2 Islamabad",
+  },
+  {
+    name: "Dr.Hira Asim",
+    slug: "dr-hira-asim",
+    membershipNumber: "CO-193",
+    designation: "SMO",
+    specialty: "Clinical Oncologist",
+    qualification: "MBBS,FCPS, FRCR",
+    hospitalAddress: "NORI Hanna Road, G8/2 Islamabad",
+    clinicAddress: "NORI Hanna Road, G8/2 Islamabad",
+  },
+  {
+    name: "Dr.Asif Nisar",
+    slug: "dr-asif-nisar-2",
+    membershipNumber: "CO-190",
+    designation: "SMO",
+    specialty: "Radiation Oncology",
+    qualification: "MBBS,MS,F CPS",
+    hospitalAddress: "NORI Hanna Road, G8/2 Islamabad",
+    clinicAddress: "NORI Hanna Road, G8/2 Islamabad",
+  },
+  {
+    name: "Dr.Aisha Manan",
+    slug: "dr-aisha-manan",
+    membershipNumber: "CO-192",
+    designation: "MO",
+    specialty: "Radiation Oncology",
+    qualification: "MBBS,DMR T",
+    hospitalAddress: "NORI Hanna Road, G8/2 Islamabad",
+    clinicAddress: "NORI Hanna Road, G8/2 Islamabad",
+  },
+  {
+    name: "Dr. Zunaira Zentesh Zonjani",
+    slug: "dr-zunaira-zentesh-zonjani",
+    membershipNumber: "CO-134",
+    designation: "SMO",
+    specialty: "Clinical Oncology",
+    qualification: "M.Sc.",
+    hospitalAddress: "GINUM, Gujranwala",
+    clinicAddress: "House No. 59, Street No. 40, Gunj Mughal Pura; Lahore",
+  },
+  {
+    name: "Dr. Zia-ud-Din Ahmed",
+    slug: "dr-zia-ud-din-ahmed",
+    membershipNumber: "MO-008",
+    designation: "PMO",
+    specialty: "Medical Oncology",
+    qualification: "FCPS",
+    hospitalAddress: "INMOL Hospital, Wahdit Road, Lahore",
+    clinicAddress: "Not listed",
+  },
+  {
+    name: "Dr. Zeeshan Ahmed Alvi",
+    slug: "dr-zeeshan-ahmed-alvi",
+    membershipNumber: "CO-113",
+    designation: "Consultant",
+    specialty: "Clinical Oncology",
+    qualification: "FCPS",
+    hospitalAddress: "CMH, Rawalpindi",
+    clinicAddress: "CMH, Rawalpindi",
+  },
+];
+
+export const doctorsBySlug = Object.fromEntries(
+  doctors.map((doctor) => [doctor.slug, doctor]),
+);

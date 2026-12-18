@@ -147,153 +147,55 @@ export const pscoChatKnowledge = [
   {
     topic: "About PSCO",
     details:
-      `PSCO means Pakistan Society of Clinical Oncology. The About page describes it as a national body representing specialists involved in cancer care, including clinical, radiation, medical, surgical and pediatric oncologists; hematologists; nuclear physicians; medical physicists; radiotherapy technologists; and specialist oncology nurses. Its mission is to serve and promote clinical oncology and allied sciences involved in cancer treatment.
-
-PSCO's vision is to improve cancer-care quality, promote cost-effective clinical oncology in resource-restricted settings, share cancer-care information with patients and the public, support prevention and screening, strengthen postgraduate training, and promote innovation, research and scientific exchange.
-
-Its stated objectives include community service through diagnostic, therapeutic and research expertise; academic education at undergraduate and postgraduate levels; support for members; radiation awareness; cancer research; prevention and early detection awareness; trainee courses and continuing professional education; and collaboration to improve education and training standards.
-
-Past presidents listed on the About page: Prof. Ghulam Sarwar (1999–2002); Prof. Abrar Ahmed (2002–2008); Prof Ahmed Usman (2008–2010); Prof Dr Shaharyar (2010–2014); Dr Arif Jamshed (2014–2016); Dr. Muhammad Faheem (2016–2024).`,
+      "PSCO means Pakistan Society of Clinical Oncology. It serves and promotes clinical oncology and allied sciences, supports community service using diagnostic, therapeutic and research expertise, promotes education and research, supports members, and raises awareness about cancer prevention and early detection.",
     href: "/about-us",
-  },
-  {
-    topic: "Executive Council and leadership",
-    details:
-      `The Executive Council page lists:
-- Patron in Chief: Prof. S. Hassan Manzoor Zaidi
-- Patron: Prof. Abrar Ahmed Javed
-- Board of Directors: Dr. Muhammad Faheem and Dr. Asghar H Asghar
-- President: Dr. Azhar Rashid
-- Senior Vice President: Dr. Humera Mehmood
-- Vice President: Dr. Nasir Ali
-- General Secretary: Dr. Rab Nawaz Maken
-- Joint Secretary: Dr. Abdul Mateen
-- R&D Secretary: Dr. Salman Arif
-- Regional Councilor, Punjab: Dr. Asif Masood
-- Regional Councilor, Sindh: Dr. Ameen Abbasi
-- Regional Councilor, KPK: Dr. Irfan Haider
-- Regional Councilor, Balochistan: Dr. Feroz Khan Achakzai
-- Regional Councilor, Overseas: Dr. Waqas Ishtiaq Ali`,
-    href: "/executive-council",
   },
   {
     topic: "Membership",
     details:
-      `PSCO offers full and associate memberships. Full membership is for qualified clinical or radiation oncologists who hold FCPS Radiotherapy, FRCR Clinical Oncology, M.D Oncology, DMRT, MCPS Radiotherapy, a Diploma from the American Board of Radiation Oncology, or an equivalent qualification recognized by PMDC; applicants must be in active practice and have credentials approved by the Membership Committee.
-
-Associate membership is for people qualified in other oncology-related disciplines, including medical oncology, hematology, pediatric oncology, radiology, nuclear medicine, and interested physicians in gynecology, medicine, surgery, ENT, pediatrics, urology, psychiatry and pathology. Medical physicists, radiation technologists and nurses working in chemotherapy or radiotherapy departments are also included.
-
-Benefits listed: PSCO representation, a membership number and certificate, discounted annual-conference registration, opportunity to apply for travel grants and professional-development sponsorships, participation in PSCO task forces, and voting rights for full members. The page currently says there is no membership fee; it may be reviewed in future.
-
-The Membership page lists these general application documents: completed form, updated CV, primary qualification degree, current appointment letter, two professional references and a recent photograph. In the actual online form, the photograph, updated resume and primary degree are marked required; the appointment letter and references are optional.`,
+      "PSCO offers full and associate membership. Full membership is for qualified clinical or radiation oncologists who meet recognized qualification and active-practice requirements; associate membership is for professionals in oncology-related disciplines and allied healthcare. The website lists benefits including a membership number and certificate, discounted annual-conference registration, professional development opportunities, and voting rights for full members. The membership page currently says there is no membership fee. The application guide asks applicants to submit the application form, updated CV, primary qualification degree, current appointment letter, two references, and a recent photograph.",
     href: "/membership",
   },
   {
     topic: "Membership application",
     details:
-      `The application page is /become-a-member. Its form requests name, designation, speciality, qualification, residential/hospital/clinic addresses and phone numbers, a required phone number, a required email, and a reference. Required uploads are a recent photograph, complete updated resume and primary qualification degree. A current appointment letter and two field references are optional in the form.
-
-Important: the website explicitly says the form is not connected to PSCO's application service. Submitting it does not upload or save the visitor's information or files. Do not tell visitors that an application has been received or submitted.`,
+      "Applicants can read the application guide and complete the form at the Become a Member page.",
     href: "/become-a-member",
   },
   {
     topic: "Contact PSCO",
     details:
-      `General PSCO email: info@psco.com.pk. Islamabad contact address: NORI Hospital, G-8/3 Hanna Road, Islamabad. Islamabad phone: +92 51 9260611.
-
-National head office: Pakistan Society of Clinical Oncology, KIRAN Hospital, Gulzar e Hijri, Scheme 33, Karachi. Karachi phones: +92 331 4682979 and +92 21 99261614.
-
-ONCO Secretariat email: onco@psco.com.pk. Use this for congress registration, submission, accommodation and industry-participation questions.`,
+      "General email: info@psco.com.pk. Islamabad contact: +92 51 9260611, NORI Hospital G-8/3 Hanna Road, Islamabad. National head office: KIRAN Hospital, Gulzar e Hijri, Scheme 33, Karachi; telephone +92 331 4682979 and +92 21 99261614. ONCO Secretariat email: onco@psco.com.pk.",
     href: "/contact",
   },
   {
     topic: "ONCO 2027",
     details:
-      `ONCO 2027 is the 28th Annual Cancer Congress. The page lists the theme "Evidence Based Precision in Oncology", dates January 29–31, 2027, and venue Pearl Continental Hotel, Lahore. The published abstract-submission deadline is November 15, 2026. The abstract link is https://conference.psco.com.pk/login.
-
-Do not claim registration or abstract submission is currently open based on the posted page. Give the published dates and deadline, then advise visitors to confirm current status with the ONCO Secretariat at onco@psco.com.pk. The page also links to the ONCO 2027 sponsorship-opportunities page.`,
+      "The 28th Annual Cancer Congress is listed for January 29–31, 2027 at Pearl Continental Hotel, Lahore. The page lists an abstract-submission deadline of November 15, 2026 and provides a Submit an Abstract link to the PSCO conference portal. For current registration, submission, accommodation, sponsorship, and industry-participation details, contact the ONCO Secretariat at onco@psco.com.pk.",
     href: "/onco-2027",
-  },
-  {
-    topic: "ONCO 2027 registration and attendance",
-    details:
-      `The ONCO 2027 Sponsorship Opportunities page lists these registration fees:
-- Consultants / GPs: PKR 20,000
-- PGs / Residents: PKR 10,000; a letter of PGship from the concerned HOD is required
-- Foreign delegates: USD 250
-- Accompanying person: PKR 10,000; no bag, meals only
-- Pharma delegates: PKR 10,000; no bag, meals only
-
-The ONCO 2027 industry-participation procedures say industry representatives and sponsored participants must complete the registration process communicated by the Secretariat before attending congress activities. Meal arrangements and access instructions are shared by organizers according to registration category. Confirm current fees, availability, access and instructions with onco@psco.com.pk before making plans.`,
-    href: "/sponsorship-opportunities",
-  },
-  {
-    topic: "ONCO 2027 industry SOPs and sponsorship",
-    details:
-      `The ONCO 2027 Standard Operating Procedures say:
-- Follow Secretariat deadlines for submissions, registrations, sponsorship and industry participation; confirm final schedules and requirements with the Secretariat.
-- Sponsored speakers should be relevant subject experts. Submit speaker profiles and proposed talk titles for Secretariat review; scientific content is reviewed.
-- Coordinate proposed faculty and delegate participation with the Secretariat; selections depend on congress approval and availability.
-- Coordinate sponsorship for residents and medical officers in advance and follow the registration and sponsorship process.
-- Industry engagement must respect the scientific program and not disrupt sessions; coordinate suitable times with the congress team.
-- Industry representatives and sponsored participants must register before attending congress activities.
-- Organizers provide meal arrangements and access instructions for each registration category.
-- Exhibition stalls are allocated by the Secretariat according to confirmed sponsorship and venue availability.
-- Contact the Secretariat for accommodation and room allocation.
-- Sponsors must confirm exhibition representative names and numbers and follow venue access requirements.
-- Sponsors should nominate one focal person to coordinate with the ONCO 2027 team.
-
-The sponsorship page lists Platinum at PKR 9.5 million + tax (10 pharma registrations); Gold at PKR 8 million + tax (8); Silver at PKR 7 million + tax (6); and Bronze at PKR 6 million + tax (4). Each tier includes its named suite and corresponding room allocation; sponsors pay suite fabrication and allocated hotel-room costs.
-
-Other listed opportunities include Hospitality Suite PKR 3 million + tax; Deluxe Stall PKR 2.5 million + tax; Standard Stall PKR 2 million + tax (each includes 3 pharma registrations); Registration Desk PKR 3 million + tax; Inaugural Dinner PKR 1.5 million + tax; Audio Visuals PKR 4 million + tax; Gala Dinner PKR 2 million + tax; Scientific Sessions PKR 3 million + tax; Printing PKR 1 million + tax; Transport PKR 1 million + tax; Shields PKR 1 million + tax. Lunch and tea sponsorship are listed as actual cost. Confirm package availability and full terms with onco@psco.com.pk.`,
-    href: "/sponsorship-opportunities",
   },
   {
     topic: "ONCO 2026",
     details:
-      "ONCO 2026 was the 27th Annual Cancer Congress, listed for January 23–25, 2026 at Karachi Marriott. The website's industry procedures require vendors to meet Secretariat deadlines, submit sponsored-speaker profiles and talk preferences for scientific review, coordinate faculty selections and resident/medical-officer sponsorship in advance, register sponsored participants before attending, and confirm exhibition representatives. For the archived program or any remaining questions, contact onco@psco.com.pk.",
+      "The ONCO 2026 page lists the 27th Annual Cancer Congress for January 23–25, 2026 at Karachi Marriott. For current questions, contact onco@psco.com.pk.",
     href: "/onco-2026",
   },
   {
     topic: "ONCO archive",
     details:
-      `PSCO's ONCO archive is separate from the other Past Events menu.
-- ONCO 2026 was the 27th Annual Cancer Congress, January 23–25, 2026 at Karachi Marriott.
-- ONCO 2025 was the 26th Annual Cancer Congress, February 21–23, 2025 at DHA Rumanza, PC Hotel, Multan. Its tagline was "Hope in the face of adversity." The page lists international faculty, pre-conference workshops, state-of-the-art lectures, scientific exhibitions and social events.
-- ONCO 2024 was the 25th Annual Cancer Congress, March 1–3, 2024. Its poster theme was "Pursuing Horizons in Oncology".
-- ONCO 2023 was the 24th Annual Cancer Congress, February 24–26, 2023 at Nishat Hotel, Johar Town, Lahore. The page lists Congress Chair Dr. Abubaker Shahid and PSCO President Dr. Mohammad Faheem.
-
-The site also has pages for ONCO 2017, 2015, 2013, 2011 and 2001. Available scientific programs and media are linked from the relevant archive pages.`,
+      "The site has PSCO ONCO conference pages and archives, including ONCO 2025 in Multan, ONCO 2024, ONCO 2023, and earlier conferences. Open the relevant event page from the ONCO or PSCO Past Events navigation for its available program and archive information.",
     href: "/onco-2025",
   },
   {
-    topic: "Past Events archive",
+    topic: "Other event archives",
     details:
-      `The separate Past Events menu contains:
-- 23rd Shaukat Khanum Cancer Symposium: November 6–8, 2026, Lahore, hybrid meeting.
-- Managing Breast Cancer in Young Women: Young Women's Forum, virtual, September 20, 2023. It brought experts, survivors, caregivers and advocates together to discuss young women's breast-cancer challenges, multidisciplinary care, difficult cases and current guidelines.
-- 25th FARO Webinar, "Winning the Fight Against Cancer": online, August 31, 2023; hosted by IROS and IRORA; no registration fee. Speakers included Cherian Varghese (WHO South-East Asia Regional Office) and Soehartati Gondhowiardjo (Indonesian Radiation Oncology Society).
-- FARO webinar on re-irradiation of medulloblastoma: July 31, 2023; featured pediatric radiation-oncology experts from Asia.
-- 5th FARO Webinar on recurrent head and neck cancer and brachytherapy: online, April 22, 2021, 20:00–22:00 Beijing time.
-- 2020 Korean Association for Lung Cancer (KALC) International Conference Virtual: November 19–20, 2020; English-language virtual e-conference hosted by KALC.
-
-These are separate from PSCO's ONCO conference archive.`,
-    href: "/shaukat-khanum-symposium",
-  },
-  {
-    topic: "R&D Wing",
-    details:
-      `The PSCO Research & Development Wing brings oncology professionals together to advance learning, exchange ideas and build partnerships that strengthen cancer care. Its page describes a diverse community of clinical and radiation oncologists, medical oncologists, medical physicists and other healthcare professionals sharing scientific and research information.
-
-Sections linked from the wing: PSCO Relationship (/psco-relationship), PSCO Education (/psco-education), Cancer Vaccination (/cancer-vaccination), Cancer Prevention (/cancer-prevention), Radiosurgical Platform (/radiosurgery-platforms), Research and Clinical Trials (/research-and-clinical-trials), and Media Cell (/media-cell).
-
-PSCO Relationship focuses on international knowledge-sharing, training opportunities and collaboration; listed partners include FARO and SFO as member societies, ESMO-Asia and MESTRO as endorsing societies, and IROS (Indonesian Radiation Oncology Society) and JASTRO (Japanese Society for Radiation Oncology) as strong collaborators. IROS and IRORA hosted the 25th FARO Webinar. Research and Clinical Trials describes PSCO support for Pakistan-relevant research, region-specific data, evidence-based protocols, affordability and ethical, transparent trials. PSCO Education supports learning and professional development for oncology teams and trainees.`,
-    href: "/research-development",
+      "The Past Events menu includes the Shaukat Khanum Cancer Symposium, Managing Breast Cancer in Young Women, FARO webinars, and the 2020 KALC International Conference Virtual. These are separate from PSCO's own ONCO conference archive.",
+    href: "/onco-2023",
   },
   {
     topic: "UCPOMIG",
     details:
-      "If asked about UCPOMIG, say briefly and politely: \"I couldn't verify information about UCPOMIG on the PSCO website. Could you share the full name, or contact info@psco.com.pk?\" Do not guess what the acronym means or invent event details.",
+      "The current PSCO website content does not contain confirmed information about an event or organization named UCPOMIG. Do not infer event dates, registration instructions, or affiliations. Ask the visitor to clarify the name or contact PSCO at info@psco.com.pk.",
     href: "/contact",
   },
 ];

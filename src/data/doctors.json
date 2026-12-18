@@ -1,0 +1,2822 @@
+[
+  {
+    "id": "MO-014",
+    "name": "Dr. Zeba Aziz",
+    "slug": "dr-zeba-aziz",
+    "designation": "Professor",
+    "specialty": "Medical Oncology",
+    "qualification": "Diplomat American Board; FCPS",
+    "hospital": "Department of Oncology; Hameed Lateef Hospital; Ferozpur road; Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "MO-033",
+    "name": "Dr. Zarka Samoon",
+    "slug": "dr-zarka-samoon",
+    "designation": "Sr. Instructor",
+    "specialty": "Medical Oncology",
+    "qualification": "FCPS",
+    "hospital": "AKUH",
+    "clinic": ""
+  },
+  {
+    "id": "CO-055",
+    "name": "Dr. Zainab Jan",
+    "slug": "dr-zainab-jan",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc",
+    "hospital": "IRNUM Cancer Hospital; University Campus; Peshawar",
+    "clinic": ""
+  },
+  {
+    "id": "CO-121",
+    "name": "Dr. Zahid Mahmood Khan",
+    "slug": "dr-zahid-mahmood-khan",
+    "designation": "Associate Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "",
+    "hospital": "Bolan Medical Complex Hospital, BMCH Quetta",
+    "clinic": ""
+  },
+  {
+    "id": "NM-007",
+    "name": "Dr. Zafar Nasir",
+    "slug": "dr-zafar-nasir",
+    "designation": "SMO",
+    "specialty": "Nuclear Medicine",
+    "qualification": "FCPS",
+    "hospital": "Atomic Energy Medical Centre / JPMC; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-028",
+    "name": "Dr. Zafar Alauddin",
+    "slug": "dr-zafar-alauddin",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT; FCPS",
+    "hospital": "INMOL Hospital; Wahdat Road; Lahore",
+    "clinic": "Fatima Memorial Hospital Shadman; Lahore"
+  },
+  {
+    "id": "MO-032",
+    "name": "Dr. Yasmin Rashid",
+    "slug": "dr-yasmin-rashid",
+    "designation": "Assistant Prof",
+    "specialty": "Medical Oncology",
+    "qualification": "FCPS",
+    "hospital": "AKUH",
+    "clinic": ""
+  },
+  {
+    "id": "CO-103",
+    "name": "Dr. Waseem Ali",
+    "slug": "dr-waseem-ali",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Registrar Radiotherapy Oncology Ward; Mayo Hospital; Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "CO-101",
+    "name": "Dr. Waqas Ishtiaq Ali",
+    "slug": "dr-waqas-ishtiaq-ali",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "MBBS (KE) FCPS (Pak) FRCR (UK)",
+    "hospital": "Queens Haematology & Oncology Centre, Castle Hill Hospital, Cottingham. HU16 5JQ United Kingdom.",
+    "clinic": ""
+  },
+  {
+    "id": "CO-122",
+    "name": "Dr. Uzma Masood",
+    "slug": "dr-uzma-masood",
+    "designation": "SR",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "61-B, Johar Town, Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "CO-092",
+    "name": "Dr. Uzma Jameel",
+    "slug": "dr-uzma-jameel",
+    "designation": "Assistant Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Shifa International Hospital; H-8/4; Islamabad",
+    "clinic": ""
+  },
+  {
+    "id": "CO-203",
+    "name": "Dr. Usman Ali",
+    "slug": "dr-usman-ali",
+    "designation": "Asst Prof",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Oncology department cmh lahore",
+    "clinic": "Oncology department cmh lahore"
+  },
+  {
+    "id": "CO-206",
+    "name": "Dr. Talha Maqsood",
+    "slug": "dr-talha-maqsood",
+    "designation": "Asst Prof",
+    "specialty": "Clinical Oncology",
+    "qualification": "FRCR; FCPS.",
+    "hospital": "Oncology department cmh lahore",
+    "clinic": "Oncology department cmh lahore"
+  },
+  {
+    "id": "CO-089",
+    "name": "Dr. Tahseen Fatima",
+    "slug": "dr-tahseen-fatima",
+    "designation": "DCMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "MCPS",
+    "hospital": "NMI; 100/1 Depot Lines, Mansfield Street Sadar; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "MO-020",
+    "name": "Dr. Tahis Shamsi",
+    "slug": "dr-tahis-shamsi",
+    "designation": "",
+    "specialty": "",
+    "qualification": "",
+    "hospital": "NIBD, Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-164",
+    "name": "Dr. Tahir Mehmood",
+    "slug": "dr-tahir-mehmood",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Northampton General Hospital NHS Trust",
+    "clinic": ""
+  },
+  {
+    "id": "CO-161",
+    "name": "Dr. Tabinda Sadaf",
+    "slug": "dr-tabinda-sadaf",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FRCR",
+    "hospital": "SKMCH, Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "MO-004",
+    "name": "Dr. Syed Muhammad Irfan",
+    "slug": "dr-syed-muhammad-irfan",
+    "designation": "Professor",
+    "specialty": "Hematology Oncology",
+    "qualification": "FACP; FCPS",
+    "hospital": "Liaquat National Hospital; Stadium Road; Karachi",
+    "clinic": "Liaquat National Hospital; Stadium Road; Karachi"
+  },
+  {
+    "id": "CO-130",
+    "name": "Dr. Syed Mohsin Raza",
+    "slug": "dr-syed-mohsin-raza",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "GINUM, Gujranwala",
+    "clinic": "C/o Dr. Syed Mohsin Raza Street No. 29, Popular Colony"
+  },
+  {
+    "id": "CO-052",
+    "name": "Dr. Syed Jawad Akhtar Gilani",
+    "slug": "dr-syed-jawad-akhtar-gilani",
+    "designation": "DCMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "MCPS",
+    "hospital": "IRNUM Hospital; University Campus; Peshawar",
+    "clinic": "D-5; Auqaf Plaza; Dabgari Gardens; Peshawar"
+  },
+  {
+    "id": "CO-005",
+    "name": "Dr. Syed Ijaz Hussain Shah",
+    "slug": "dr-syed-ijaz-hussain-shah",
+    "designation": "Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Allied Hospital; Faisalabad",
+    "clinic": "Saahil Hospital; Faisalabad"
+  },
+  {
+    "id": "CO-001",
+    "name": "Dr. Syed Hassan Manzoor Zaidi",
+    "slug": "dr-syed-hassan-manzoor-zaidi",
+    "designation": "Professor (Retired)",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT; FRCR; FCPS.",
+    "hospital": "Baqai Institute of Oncology; Plot No. 1-2; Block No.2; Nazimabad; Karachi – 74600",
+    "clinic": "No.12; 2nd Floor; Taj Medical Complex; M.A. Jinnah Road; Karachi"
+  },
+  {
+    "id": "CO-102",
+    "name": "Dr. Syed Furqan Ahmed Hashmi",
+    "slug": "dr-syed-furqan-ahmed-hashmi",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc, FCPS",
+    "hospital": "Atomic Energy Medical Centre / JPMC; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-033",
+    "name": "Dr. Syed Ather Saeed Kazmi",
+    "slug": "dr-syed-ather-saeed-kazmi",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "MRCP; FRCR",
+    "hospital": "",
+    "clinic": "Shaukat Khanum Memorial Cancer Hospital; Johar Town; Lahore"
+  },
+  {
+    "id": "CO-038",
+    "name": "Dr. Syed Asad Abbas",
+    "slug": "dr-syed-asad-abbas",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FRCR; FCPS",
+    "hospital": "Shaukat Khanum Memorial Cancer Hospital; Johar Town; Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "CO-163",
+    "name": "Dr. Sumera Butt",
+    "slug": "dr-sumera-butt",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "SKMCH, Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "CO-025",
+    "name": "Dr. Sohail Murad Bhatti",
+    "slug": "dr-sohail-murad-bhatti",
+    "designation": "DCMO",
+    "specialty": "Clinical Oncology; Radiology",
+    "qualification": "DMRT",
+    "hospital": "GINUM Cancer Hospital; Nizampur, Sialkot Road; Gujranwala",
+    "clinic": "Majeed Medical Complex; Hospital Road; MunirChowk; Gujranwala"
+  },
+  {
+    "id": "CO-135",
+    "name": "Dr. Siraj Ahmed Abbasi",
+    "slug": "dr-siraj-ahmed-abbasi",
+    "designation": "Head Dept of Oncology. GIMS Gambat",
+    "specialty": "Clinical Oncology",
+    "qualification": "MCPS, DMRT",
+    "hospital": "IRNUM Hospital, Peshawar",
+    "clinic": "1-A, Motiya Road, Central Pak Wah Cantt."
+  },
+  {
+    "id": "CO-120",
+    "name": "Dr. Shoukat Ali",
+    "slug": "dr-shoukat-ali",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "SINOR Cancer Hospital, Marghuzar Road, Saidu Sharif, Swat",
+    "clinic": "Rehman Medical center, Opposite Central Hospital, Saidu Sharif, Swat"
+  },
+  {
+    "id": "CO-162",
+    "name": "Dr. Shoaib Ahmed",
+    "slug": "dr-shoaib-ahmed",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "King Faisal Hospital, Riyadh",
+    "clinic": ""
+  },
+  {
+    "id": "CO-162",
+    "name": "Dr. Shoaib Ahmad",
+    "slug": "dr-shoaib-ahmad",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS , FRCR",
+    "hospital": "East Midlands Clinical Oncology University hospitals Royal infirmary Leicester",
+    "clinic": ""
+  },
+  {
+    "id": "NM-022",
+    "name": "Dr. Shazia Fatima",
+    "slug": "dr-shazia-fatima",
+    "designation": "PMO",
+    "specialty": "Nuclear Medicine",
+    "qualification": "FCPS",
+    "hospital": "NORI, Islamabad",
+    "clinic": "NORI, Islamabad"
+  },
+  {
+    "id": "MO-037",
+    "name": "Dr. Shamvil Ashraf",
+    "slug": "dr-shamvil-ashraf",
+    "designation": "Prof",
+    "specialty": "Paeds Oncology",
+    "qualification": "FCPS",
+    "hospital": "CCH",
+    "clinic": ""
+  },
+  {
+    "id": "CO-144",
+    "name": "Dr. Shamoon Ansari",
+    "slug": "dr-shamoon-ansari",
+    "designation": "",
+    "specialty": "Clinical Oncology",
+    "qualification": "FRCP, M.Sc.",
+    "hospital": "UPMC Whitfield Cancer Centre – Ireland",
+    "clinic": "Latin de Road, Ireland"
+  },
+  {
+    "id": "CO-012",
+    "name": "Dr. Shahid Rasul",
+    "slug": "dr-shahid-rasul",
+    "designation": "Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Oncology Department; Combined Military Hospital; Rawalpindi",
+    "clinic": ""
+  },
+  {
+    "id": "NM-001",
+    "name": "Dr. Shahid Kamal",
+    "slug": "dr-shahid-kamal",
+    "designation": "",
+    "specialty": "Nuclear Medicine",
+    "qualification": "M.Sc.; FCPS; Ph.D.;",
+    "hospital": "NMI Saddar; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-011",
+    "name": "Dr. Shahid Hameed",
+    "slug": "dr-shahid-hameed",
+    "designation": "",
+    "specialty": "Clinical Oncology",
+    "qualification": "Diplomat Board; FCPS",
+    "hospital": "Shaukat Khanum Cancer Hospital; Johar Town; Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "CO-082",
+    "name": "Dr. Shaheen Ashraf Ali",
+    "slug": "dr-shaheen-ashraf-ali",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "KIRAN Hospital; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-003",
+    "name": "Dr. Shaharyar",
+    "slug": "dr-shaharyar",
+    "designation": "Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "DTCD; DMRT; MCPS; FCPS",
+    "hospital": "Department of Clinical Oncology; K.E. M.U. & Mayo Hospital; Lahore",
+    "clinic": "Surgi Med Hospital; Lahore"
+  },
+  {
+    "id": "CO-201",
+    "name": "Dr. Shah Zaib",
+    "slug": "dr-shah-zaib",
+    "designation": "Medical Officer",
+    "specialty": "Clinical Oncology",
+    "qualification": "Msc (Clinical Oncology)",
+    "hospital": "",
+    "clinic": ""
+  },
+  {
+    "id": "CO-171",
+    "name": "Dr. Serosh",
+    "slug": "dr-serosh",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "NORI",
+    "clinic": ""
+  },
+  {
+    "id": "CO-131",
+    "name": "Dr. Sehrish Razzaq",
+    "slug": "dr-sehrish-razzaq",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "GINUM, Gujranwala",
+    "clinic": "C/o MN Farhan Razzaq, Near Masjid Tauheed; Peoples ColoT"
+  },
+  {
+    "id": "CO-078",
+    "name": "Dr. Sehar Palijo",
+    "slug": "dr-sehar-palijo",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "BINO Cancer Hospital; Noor Mahal road; Bahawalpur",
+    "clinic": "BINO Cancer Hospital; Noor Mahal road; Bahawalpur"
+  },
+  {
+    "id": "CO-059",
+    "name": "Dr. Sardar Khatoon",
+    "slug": "dr-sardar-khatoon",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "NORI Cancer Hospital; Sakrand Road; Nawabshah",
+    "clinic": ""
+  },
+  {
+    "id": "NM-014",
+    "name": "Dr. Saqib Khan",
+    "slug": "dr-saqib-khan",
+    "designation": "Head Nuclear Medicine",
+    "specialty": "Nuclear Medicine",
+    "qualification": "M.Sc. FCPS",
+    "hospital": "Multan Institute of Nuclear Medicine and Radiotherapy (MINAR); Nishtar Hospital Multan",
+    "clinic": "Fatima Medical Centre, Multan"
+  },
+  {
+    "id": "MO-027",
+    "name": "Dr. Saqib Hussain Ansari",
+    "slug": "dr-saqib-hussain-ansari",
+    "designation": "Assistant Professor",
+    "specialty": "Hematology",
+    "qualification": "Ph.D.",
+    "hospital": "National Institute of Blood Disease & BMT, NIBD, Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-152",
+    "name": "Dr. Sana Naeem",
+    "slug": "dr-sana-naeem",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "INMOL, Lahore",
+    "clinic": "INMOL, Lahore"
+  },
+  {
+    "id": "CO-112",
+    "name": "Dr. Samiullah Khan",
+    "slug": "dr-samiullah-khan",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "DINAR Cancer Hospital, POBox 03, Draban road, D.I.Khan",
+    "clinic": "City Medical Centre, Near Faqirni Gate, Townhall, D.I. Khan"
+  },
+  {
+    "id": "CO-063",
+    "name": "Dr. Samina Asif",
+    "slug": "dr-samina-asif",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "NORI, Sector G -8/3, Islamabad",
+    "clinic": ""
+  },
+  {
+    "id": "NM-018",
+    "name": "Dr. Salman Habib",
+    "slug": "dr-salman-habib",
+    "designation": "PMO",
+    "specialty": "Nuclear Medicine",
+    "qualification": "M.Sc",
+    "hospital": "KIRAN, Karachi",
+    "clinic": "KIRAN Hospital, Safoora Goth Karachi"
+  },
+  {
+    "id": "CO-043",
+    "name": "Dr. Salman Arif",
+    "slug": "dr-salman-arif",
+    "designation": "Assistant Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Oncology Department; C.M.H.; Lahore Cantt.",
+    "clinic": ""
+  },
+  {
+    "id": "CO-054",
+    "name": "Dr. Sajid Zaman",
+    "slug": "dr-sajid-zaman",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "INOR Cancer Hospital; Abbotabad",
+    "clinic": ""
+  },
+  {
+    "id": "MO-017",
+    "name": "Dr. Saira Hassan",
+    "slug": "dr-saira-hassan",
+    "designation": "",
+    "specialty": "Medical Oncology",
+    "qualification": "Diplomat American Board",
+    "hospital": "Department of Radiation Oncology Shifa International Hospital; Islamabad",
+    "clinic": ""
+  },
+  {
+    "id": "MO-029",
+    "name": "Dr. Saima Manzir",
+    "slug": "dr-saima-manzir",
+    "designation": "Assistant Professor",
+    "specialty": "Hematology",
+    "qualification": "MCPS; FCPS",
+    "hospital": "National Institute of Blood Disease & BMT, NIBD, Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-133",
+    "name": "Dr. Saima Madiha Shabbir",
+    "slug": "dr-saima-madiha-shabbir",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "GINUM, Gujranwala",
+    "clinic": "House No. 5, Gulberg Colony, Sui Gas Road; Gujranwala"
+  },
+  {
+    "id": "NM-024",
+    "name": "Dr. Saif-ul-Haq",
+    "slug": "dr-saif-ul-haq",
+    "designation": "PMO",
+    "specialty": "Nuclear Medicine",
+    "qualification": "FCPS",
+    "hospital": "NORI, Islamabad",
+    "clinic": "NORI, Islamabad"
+  },
+  {
+    "id": "CO-069",
+    "name": "Dr. Saif ur Rehman",
+    "slug": "dr-saif-ur-rehman",
+    "designation": "Assistant Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Civil Hospital; Bahawalpur",
+    "clinic": "Iqbal Hospital; Noor Mahal Road; Bahawalpur"
+  },
+  {
+    "id": "CO-200",
+    "name": "Dr. Saeed Ur Rehman",
+    "slug": "dr-saeed-ur-rehman",
+    "designation": "Medical Officer",
+    "specialty": "Clinical Oncology",
+    "qualification": "Msc (Clinical Oncology)",
+    "hospital": "",
+    "clinic": ""
+  },
+  {
+    "id": "CO-071",
+    "name": "Dr. Sadia Rizvi",
+    "slug": "dr-sadia-rizvi",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "KIRAN Hospital, Gulzar- e-Hijri, KDA Scheme 33, Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-018",
+    "name": "Dr. Sadaqat Ali Gurchani",
+    "slug": "dr-sadaqat-ali-gurchani",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Radiotherapy Ward; Nishtar Hospital; Multan",
+    "clinic": ""
+  },
+  {
+    "id": "MO-007",
+    "name": "Dr. Sadaf Chiragh",
+    "slug": "dr-sadaf-chiragh",
+    "designation": "Assistant Professor",
+    "specialty": "Medical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Medical Oncology Ward PGMI / Hayatabad Medical Complex; Peshawar",
+    "clinic": ""
+  },
+  {
+    "id": "CO-094",
+    "name": "Dr. S Amir Maqbool",
+    "slug": "dr-s-amir-maqbool",
+    "designation": "PMO",
+    "specialty": "",
+    "qualification": "FCPS",
+    "hospital": "KIRAN Hospital; Karachi",
+    "clinic": "Zubaida Medical Centre; Karachi"
+  },
+  {
+    "id": "CO-061",
+    "name": "Dr. Rubina Ali",
+    "slug": "dr-rubina-ali",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "MCPS",
+    "hospital": "NORI, Sector G-8/3, Islamabad",
+    "clinic": ""
+  },
+  {
+    "id": "CO-149",
+    "name": "Dr. Rida Safdar",
+    "slug": "dr-rida-safdar",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "CENAR Quetta",
+    "clinic": "House No: B-CAT-I/7, New Colony Chashma, Mianwali"
+  },
+  {
+    "id": "CO-037",
+    "name": "Dr. Riaz urRehman",
+    "slug": "dr-riaz-urrehman",
+    "designation": "",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Jinnah Hospital; Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "MO-043",
+    "name": "Dr. Rehan Abdullah",
+    "slug": "dr-rehan-abdullah",
+    "designation": "MO",
+    "specialty": "Medical Oncology",
+    "qualification": "MBBS, MSc",
+    "hospital": "INMOL, Lahore",
+    "clinic": "INMOL, Lahore"
+  },
+  {
+    "id": "CO-140",
+    "name": "Dr. Rawail Ahmed",
+    "slug": "dr-rawail-ahmed",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "RNUM, Peshawar",
+    "clinic": "Doctor plaza oppotie to Hayatabad Medical Complex; Peshawar"
+  },
+  {
+    "id": "CO-036",
+    "name": "Dr. Rauf Khattak",
+    "slug": "dr-rauf-khattak",
+    "designation": "Director, DCMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "IRNUM Hospital; University Campus; Peshawar",
+    "clinic": "Doctor’s Plaza, Opp. Hayatabad Medical Complex; Near Shaukat Khanum Lab; Phase -IV; Peshawar"
+  },
+  {
+    "id": "CO-100",
+    "name": "Dr. Rana Atique Anwar",
+    "slug": "dr-rana-atique-anwar",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "District Headquarter Hospital; Lodhran",
+    "clinic": "Fatima Medical Centre; Mutlan"
+  },
+  {
+    "id": "CO-116",
+    "name": "Dr. Rafshan Sadiq",
+    "slug": "dr-rafshan-sadiq",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "PINUM, Faisalabad",
+    "clinic": ""
+  },
+  {
+    "id": "CO-060",
+    "name": "Dr. Rafia Toor",
+    "slug": "dr-rafia-toor",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc",
+    "hospital": "NORI, Henna Road, Sector G-8/3, Islamabad",
+    "clinic": ""
+  },
+  {
+    "id": "CO-040",
+    "name": "Dr. Rab Nawaz Maken",
+    "slug": "dr-rab-nawaz-maken",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "INMOL; New Campus Road; Lahore",
+    "clinic": "Latif Hospital; Allah HooChowk; Johar Town; Lahore"
+  },
+  {
+    "id": "CO-176",
+    "name": "Dr. Quratul Ain",
+    "slug": "dr-quratul-ain",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "MINAR, Nishtar, Multan",
+    "clinic": ""
+  },
+  {
+    "id": "CO-058",
+    "name": "Dr. Qurat ul Ain Soomro",
+    "slug": "dr-qurat-ul-ain-soomro",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "LINAR Cancer Hospital; Larkana",
+    "clinic": "Hyder Complex; Ladies Jail Road;"
+  },
+  {
+    "id": "CO-115",
+    "name": "Dr. Qurat ul Ain Badar",
+    "slug": "dr-qurat-ul-ain-badar",
+    "designation": "Assistant Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Dr. Ziauddin Hospital, Karach",
+    "clinic": "Dr. Ziauddin Hospital, Karachi"
+  },
+  {
+    "id": "CO-208",
+    "name": "Dr. Omer Riaz",
+    "slug": "dr-omer-riaz",
+    "designation": "Clinical Oncologist MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Radiation Oncology Dept. CMH Rawalpindi",
+    "clinic": "Radiation Oncology Dept. CMH Rawalpindi"
+  },
+  {
+    "id": "NM-019",
+    "name": "Dr. Numair Younis",
+    "slug": "dr-numair-younis",
+    "designation": "PMO",
+    "specialty": "Nuclear Medicine",
+    "qualification": "M.Sc",
+    "hospital": "INMOL, Lahore",
+    "clinic": "INMOL, Lahore"
+  },
+  {
+    "id": "NM-015",
+    "name": "Dr. Nosheen Fatima",
+    "slug": "dr-nosheen-fatima",
+    "designation": "Assistant Professor",
+    "specialty": "Nuclear Medicine",
+    "qualification": "MS, FCPS., FRCP.,FASNC",
+    "hospital": "Dr. Ziauddin Hospital; Street-16, Block-B, North Nazimabad, Karachi",
+    "clinic": "46-3 A Askari-5 Malir Cantt; Karachi"
+  },
+  {
+    "id": "CO-051",
+    "name": "Dr. Noor ul Ain Ainy",
+    "slug": "dr-noor-ul-ain-ainy",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "IRNUM Hospital; University Campus; Peshawar",
+    "clinic": ""
+  },
+  {
+    "id": "CO-026",
+    "name": "Dr. Noor Muhammad Soomro",
+    "slug": "dr-noor-muhammad-soomro",
+    "designation": "Associate Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "MCPS",
+    "hospital": "Cancer Unit; Civil Hospital; Karachi",
+    "clinic": "Sea Clinic; Doctor’s Plaza; Do -Talwar; Main Clifton Road; Karachi"
+  },
+  {
+    "id": "MO-011",
+    "name": "Dr. Nehal Masood",
+    "slug": "dr-nehal-masood",
+    "designation": "Associate Professor",
+    "specialty": "Medical Oncology; Hematology Oncology",
+    "qualification": "Diplomat American Board",
+    "hospital": "Radiation Oncology; Ibn-Zuhr Building (Basement), AKUH; Stadium Road; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-105",
+    "name": "Dr. Nasreen Manzoor",
+    "slug": "dr-nasreen-manzoor",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT; FCPS",
+    "hospital": "Jinnah Hospital; Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "CO-031",
+    "name": "Dr. Nasir Ali",
+    "slug": "dr-nasir-ali",
+    "designation": "Assistant Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Radiation Oncology; Ibn -Zuhr Building (Basement), AKUH; Stadium Road; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-111",
+    "name": "Dr. Naseem Begum",
+    "slug": "dr-naseem-begum",
+    "designation": "DCMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "MCPS",
+    "hospital": "House No.96, Street No. 4, Sector E-2, Phase-I, Hayatabad, Peshawar",
+    "clinic": ""
+  },
+  {
+    "id": "MO-018",
+    "name": "Dr. Narjis Muzafar",
+    "slug": "dr-narjis-muzafar",
+    "designation": "Consultant",
+    "specialty": "Medical Oncology",
+    "qualification": "Diplomat American Board",
+    "hospital": "Shaukat Khanum Memorial Cancer Hospital; Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "MO-036",
+    "name": "Dr. Najeeb Naimatullah",
+    "slug": "dr-najeeb-naimatullah",
+    "designation": "Prof",
+    "specialty": "Medical Oncology",
+    "qualification": "Diplomat American Board",
+    "hospital": "SIUT",
+    "clinic": ""
+  },
+  {
+    "id": "NM-009",
+    "name": "Dr. Najam-ud-din",
+    "slug": "dr-najam-ud-din",
+    "designation": "SMO",
+    "specialty": "Nuclear Medicine",
+    "qualification": "M.Sc.; FCPS;",
+    "hospital": "S; Atomic Energy Medical Centre / JPMC; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-090",
+    "name": "Dr. Naeem Ahmed Leghari",
+    "slug": "dr-naeem-ahmed-leghari",
+    "designation": "DCMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "MCPS; DMRT;",
+    "hospital": "Nuclear Institute of Medicine and Radiotherapy (NIMRA); Jamshoro",
+    "clinic": ""
+  },
+  {
+    "id": "MO-005",
+    "name": "Dr. Nadia Sajid",
+    "slug": "dr-nadia-sajid",
+    "designation": "SMO",
+    "specialty": "Hematology Oncology",
+    "qualification": "FCPS",
+    "hospital": "Head of PHM Unit; INMOL Cancer Hospital; New Campus Road; Lahore",
+    "clinic": "Farooq Hospital; Allama Iqbal Town; National Defence Hospital; DHA Society; Lahor"
+  },
+  {
+    "id": "CO-023",
+    "name": "Dr. Nadeem Zia Abbasi",
+    "slug": "dr-nadeem-zia-abbasi",
+    "designation": "Director, DCMO",
+    "specialty": "Clinical oncology",
+    "qualification": "M.Sc.; FCPS;",
+    "hospital": "Director of Institute of Nuclear Medicine Oncology and Radiotherapy (INOR); Abbottabad",
+    "clinic": ""
+  },
+  {
+    "id": "CO-075",
+    "name": "Dr. Nadeem Zia",
+    "slug": "dr-nadeem-zia",
+    "designation": "Assistant Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Department of Clinical Oncology; Sheikh Zayed Medical College & Hospital; Rahim Yar Khan",
+    "clinic": "Niaz Clinic (Ahsan Medical Store)"
+  },
+  {
+    "id": "CO-073",
+    "name": "Dr. Nabila Javed",
+    "slug": "dr-nabila-javed",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "IRNUM, Peshawar",
+    "clinic": "Abdara Road; University Town; Peshawar"
+  },
+  {
+    "id": "CO-160",
+    "name": "Dr. Mutahir Ali Tunio",
+    "slug": "dr-mutahir-ali-tunio",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS, FRCR",
+    "hospital": "King Fahad Medical City, Riyadh",
+    "clinic": ""
+  },
+  {
+    "id": "MO-012",
+    "name": "Dr. Munira Shabbir Moosajee",
+    "slug": "dr-munira-shabbir-moosajee",
+    "designation": "Assistant Professor",
+    "specialty": "Medical Oncology; Hematology Oncology",
+    "qualification": "Diplomat American Board",
+    "hospital": "Radiation Oncology; Ibn-Zuhr Building (Basement), AKUH; Stadium Road; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "MO-026",
+    "name": "Dr. Munira Borhany",
+    "slug": "dr-munira-borhany",
+    "designation": "Assistant Professor",
+    "specialty": "Hematology",
+    "qualification": "MCPS; FCPS",
+    "hospital": "National Institute of Blood Disease & BMT, NIBD, Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-174",
+    "name": "Dr. Muneer Ahmad",
+    "slug": "dr-muneer-ahmad",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "CENAR",
+    "clinic": "CENAR Hospital"
+  },
+  {
+    "id": "MO-023",
+    "name": "Dr. Muneeb Nasir",
+    "slug": "dr-muneeb-nasir",
+    "designation": "",
+    "specialty": "Medical Oncology",
+    "qualification": "MS Medical Oncology, MRC",
+    "hospital": "National Institute of Blood Disease & BMT, NIBD, Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-085",
+    "name": "Dr. Muhammad Yousaf Memon",
+    "slug": "dr-muhammad-yousaf-memon",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "KIRAN Hospital; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-207",
+    "name": "Dr. Muhammad Yousaf Khan",
+    "slug": "dr-muhammad-yousaf-khan",
+    "designation": "Clinical Oncologist",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS, FRCR",
+    "hospital": "Radiation Oncology Dept. CMH Rawalpindi",
+    "clinic": "Radiation Oncology Dept CMH Rawalpindi"
+  },
+  {
+    "id": "CO-097",
+    "name": "Dr. Muhammad Umer Draz",
+    "slug": "dr-muhammad-umer-draz",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "NIMRA, Jamshoro",
+    "clinic": "Advance MRI Centre Saddar, Hyderabad"
+  },
+  {
+    "id": "MO-031",
+    "name": "Dr. Muhammad Tahir",
+    "slug": "dr-muhammad-tahir",
+    "designation": "",
+    "specialty": "Medical Oncology",
+    "qualification": "FCPS (Med Onc)",
+    "hospital": "AIMC / Jinnah Hospital Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "CO-099",
+    "name": "Dr. Muhammad Salim Khan",
+    "slug": "dr-muhammad-salim-khan",
+    "designation": "Associate Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT; FFR (RCSI)",
+    "hospital": "Shifa International Hospital; Islamabad",
+    "clinic": "Shifa International Hospital; Islamabad"
+  },
+  {
+    "id": "CO-072",
+    "name": "Dr. Muhammad Sadiq",
+    "slug": "dr-muhammad-sadiq",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "CENAR, Opp. BMCH, Brewery road; Quetta",
+    "clinic": "Faisal Town, Quetta"
+  },
+  {
+    "id": "CO-139",
+    "name": "Dr. Muhammad Qasim Buriro",
+    "slug": "dr-muhammad-qasim-buriro-2",
+    "designation": "",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "NORIN Cancer Hospital Nawabshah",
+    "clinic": "NORIN Cancer Hospital; Line 2; Sakrand Road Nawabshah"
+  },
+  {
+    "id": "CO-178",
+    "name": "Dr. Muhammad Qasim Buriro",
+    "slug": "dr-muhammad-qasim-buriro",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "NORIN, Cancer Hospital Sakrand Road, Nawabshah",
+    "clinic": "Zubair Clinic Dadu Chowk Moro"
+  },
+  {
+    "id": "CO-056",
+    "name": "Dr. Muhammad Nawaz Abro",
+    "slug": "dr-muhammad-nawaz-abro",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "NORI Cancer Hospital; Nawabshah",
+    "clinic": "Rehman Doctors Chamber Nawabshah"
+  },
+  {
+    "id": "MO-030",
+    "name": "Dr. Muhammad Nadeem",
+    "slug": "dr-muhammad-nadeem",
+    "designation": "Professor",
+    "specialty": "Hematology / Medical Oncology",
+    "qualification": "FCPS (Med) – FCPS ( Med Onc)",
+    "hospital": "Oncology Department CMH, Rawalpindi",
+    "clinic": "22-A Abid Majeed Road, Rawalpindi"
+  },
+  {
+    "id": "CO-083",
+    "name": "Dr. Muhammad Murad Abbasi",
+    "slug": "dr-muhammad-murad-abbasi",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "KIRAN Hospital; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-030",
+    "name": "Dr. Muhammad Mohsin Fareed",
+    "slug": "dr-muhammad-mohsin-fareed",
+    "designation": "Consultant Clinical and Radiation Oncology",
+    "specialty": "Clinical Oncology",
+    "qualification": "– MD, MBBS, FCPS– Advanced Radiation Oncology Fellowship, Fox Chase Cancer Center 2015-2017– Supportive & Palliative Radiation Oncology Fellowship, Dana Farber / Brigham & Women’s Cancer Center, Harvard Medical School, 2017-2019",
+    "hospital": "SKMCH & RC, Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "CO-022",
+    "name": "Dr. Muhammad Khalid",
+    "slug": "dr-muhammad-khalid",
+    "designation": "Assistant Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Allied Hospital; Jail Road; Liaquat Ward; Cancer Centre; Faisalabad",
+    "clinic": "Saahil Hospital; Sheikhupura Road; Faisalabad"
+  },
+  {
+    "id": "CO-230",
+    "name": "Dr. Muhammad Irfan",
+    "slug": "dr-muhammad-irfan",
+    "designation": "Specialist",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "National Guards Health Affairs-King Abdulaziz Medical City Riyadh",
+    "clinic": ""
+  },
+  {
+    "id": "CO-091",
+    "name": "Dr. Muhammad Iqbal",
+    "slug": "dr-muhammad-iqbal-3",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "Atomic Energy Medical Centre / JPMC; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-068",
+    "name": "Dr. Muhammad Iqbal",
+    "slug": "dr-muhammad-iqbal-2",
+    "designation": "",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "IRNUM Cancer Hospital; University Campus; Peshawar",
+    "clinic": "Abbas Shakeel Plaza; Near Islamia College; University Road; Peshawar"
+  },
+  {
+    "id": "CO-202",
+    "name": "Dr. Muhammad Iqbal",
+    "slug": "dr-muhammad-iqbal",
+    "designation": "PMO",
+    "specialty": "FCPS",
+    "qualification": "Oncology",
+    "hospital": "IRNUM, Peshawar",
+    "clinic": ""
+  },
+  {
+    "id": "CO-104",
+    "name": "Dr. Muhammad Hussnain",
+    "slug": "dr-muhammad-hussnain",
+    "designation": "Assistant Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "561 – I.C.I; Township; Lahore",
+    "clinic": "561 – I.C.I; Township; Lahore"
+  },
+  {
+    "id": "CO-017",
+    "name": "Dr. Muhammad Hafeez Butt.",
+    "slug": "dr-muhammad-hafeez-butt",
+    "designation": "Associate Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "1-Cresent Medical Complex; 800 Shadman – I; Lahore",
+    "clinic": "1-Cresent Medical Complex; 800 Shadman – I; Lahore"
+  },
+  {
+    "id": "CO-007",
+    "name": "Dr. Muhammad Faheem",
+    "slug": "dr-muhammad-faheem",
+    "designation": "Director NORI Islamabad",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "NORI, G-8/3, Islamabad",
+    "clinic": "Abdullah Clinic; E – 16/3; Holy Family Road; Satellite Town; Rawalpindi"
+  },
+  {
+    "id": "CO-010",
+    "name": "Dr. Muhammad Chaudhry",
+    "slug": "dr-muhammad-chaudhry",
+    "designation": "Associate Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Fatima Jinnah Medical College; Sir Ganga Ram Hospital; Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "CO-108",
+    "name": "Dr. Muhammad Aslam Memon",
+    "slug": "dr-muhammad-aslam-memon",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "NIMRA, Jamshoro",
+    "clinic": "Quaid-e-Azam Medical Complex; Saddar; Hyderabad"
+  },
+  {
+    "id": "CO-177",
+    "name": "Dr. Muhammad Ameen Abbasi.",
+    "slug": "dr-muhammad-ameen-abbasi",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "MS, FCPS",
+    "hospital": "Nimra Cancer Hospital, Jamshoro",
+    "clinic": "Sindh diagnostic centre, main doctor’s lane, sadder. Hyderabad."
+  },
+  {
+    "id": "CO-107",
+    "name": "Dr. Muhammad Ali Memon",
+    "slug": "dr-muhammad-ali-memon",
+    "designation": "Director and Chief Oncologist",
+    "specialty": "Clinical Oncology",
+    "qualification": "MCPS, FCPS",
+    "hospital": "Atomic Energy Medical Centre / JPMC; Karachi. Neurospinal & Cancer Care Institute Karachi.",
+    "clinic": "Cancer & Breast Clinic; Soldier Bazar; Saddar; Hayderabad"
+  },
+  {
+    "id": "CO-086",
+    "name": "Dr. Muhammad Ali Afridi",
+    "slug": "dr-muhammad-ali-afridi",
+    "designation": "Associate Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "Diplomat Board",
+    "hospital": "Shifa International Hospital, Islamabad",
+    "clinic": "Shifa International Hospital, Islamabad"
+  },
+  {
+    "id": "CO-158",
+    "name": "Dr. Muhammad Ali",
+    "slug": "dr-muhammad-ali",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "King Sultan military medical city, Riyadh",
+    "clinic": ""
+  },
+  {
+    "id": "MO-016",
+    "name": "Dr. Muhammad Akram",
+    "slug": "dr-muhammad-akram",
+    "designation": "Associate Professor",
+    "specialty": "Medical Oncology",
+    "qualification": "DMRT; FCPS",
+    "hospital": "Department of Oncology; Jinnah Hospital; Lahore",
+    "clinic": "Hameed Lateef Hospital; Lahore"
+  },
+  {
+    "id": "CO-157",
+    "name": "Dr. Muhammad Adeel Ilyas",
+    "slug": "dr-muhammad-adeel-ilyas",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "King Faisal Hospital, Riyadh",
+    "clinic": ""
+  },
+  {
+    "id": "CO-077",
+    "name": "Dr. Mohammad Sohail Akhtar",
+    "slug": "dr-mohammad-sohail-akhtar",
+    "designation": "PMO",
+    "specialty": "",
+    "qualification": "DMRT",
+    "hospital": "BINO Cancer Hospital; Noor Mahal road; Bahawalpur",
+    "clinic": "BINO Cancer Hospital; Noor Mahal road; Bahawalpur"
+  },
+  {
+    "id": "MO-024",
+    "name": "Dr. Mohammad Nadeem",
+    "slug": "dr-mohammad-nadeem",
+    "designation": "Professor",
+    "specialty": "Hematology",
+    "qualification": "FCPS",
+    "hospital": "National Institute of Blood Disease & BMT, NIBD, KarachI",
+    "clinic": ""
+  },
+  {
+    "id": "CO-087",
+    "name": "Dr. Misbah Masood",
+    "slug": "dr-misbah-masood",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT; FCPS",
+    "hospital": "INMOL Hospital; Wahdat Road; Lahore",
+    "clinic": "The Practice 352 DHA Commercial Asia; Defence; Lahore"
+  },
+  {
+    "id": "CO-129",
+    "name": "Dr. Mirza Muhammad Bin Saleh Baig",
+    "slug": "dr-mirza-muhammad-bin-saleh-baig-2",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "SINOR, Swat",
+    "clinic": "SINOR Cancer Hospital; Marghuzar Road, Saidu Sharif;"
+  },
+  {
+    "id": "CO-127",
+    "name": "Dr. Mirza Muhammad Bin Saleh Baig",
+    "slug": "dr-mirza-muhammad-bin-saleh-baig",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "INOR, Abbottabad",
+    "clinic": "D.D.O Building’s Residence Officers colony, Lane #1, Kamra Road Attock"
+  },
+  {
+    "id": "MO-025",
+    "name": "Dr. Mehwesh Taj",
+    "slug": "dr-mehwesh-taj",
+    "designation": "Assistant Professor",
+    "specialty": "Hematology Oncology",
+    "qualification": "FCPS",
+    "hospital": "National Institute of Blood Disease & BMT, NIBD, Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-141",
+    "name": "Dr. Mehjabeen Marri",
+    "slug": "dr-mehjabeen-marri",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Railway Society; Quetta",
+    "clinic": "CENAR, Brewery Road Quetta"
+  },
+  {
+    "id": "CO-148",
+    "name": "Dr. Meherullah Tareen",
+    "slug": "dr-meherullah-tareen",
+    "designation": "",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "CMH, Rawalpindi",
+    "clinic": "Bolan Medical College Quetta"
+  },
+  {
+    "id": "CO-048",
+    "name": "Dr. Mazhar ud Duha",
+    "slug": "dr-mazhar-ud-duha",
+    "designation": "Assistant Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Women Medical College (WMC); Benazir Bhutto Shaheed Teaching Hospital; Abbottabad",
+    "clinic": ""
+  },
+  {
+    "id": "CO-013",
+    "name": "Dr. Mazhar Ali Shah",
+    "slug": "dr-mazhar-ali-shah",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "SMCH, Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "NM-016",
+    "name": "Dr. Maseeh uz Zaman",
+    "slug": "dr-maseeh-uz-zaman",
+    "designation": "Associate Professor",
+    "specialty": "Nuclear Medicine",
+    "qualification": "FCPS, FRCP",
+    "hospital": "AKUH, Karachi",
+    "clinic": "Stadium Road, Karachi"
+  },
+  {
+    "id": "NM-029",
+    "name": "Dr. Maryam Zeb Abbasi",
+    "slug": "dr-maryam-zeb-abbasi",
+    "designation": "Medical Officer",
+    "specialty": "Nuclear Medicine",
+    "qualification": "Msc (Nuclear Medicine)",
+    "hospital": "BINOR Cancer Hospital Phase-II, Township Bannu",
+    "clinic": ""
+  },
+  {
+    "id": "CO-117",
+    "name": "Dr. Mansoor Rafi",
+    "slug": "dr-mansoor-rafi",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Sindh Institute of Urology & Transplantation Dow University of Health Science, Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-084",
+    "name": "Dr. Mahwish Tahseen",
+    "slug": "dr-mahwish-tahseen",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "KIRAN Hospital; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-194",
+    "name": "Dr. Madiha Arif",
+    "slug": "dr-madiha-arif",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncologist",
+    "qualification": "MBBS,FCPS",
+    "hospital": "",
+    "clinic": "House no.159- E,street number 4, Jamilabad colony, near chungi no.1,MULTAN"
+  },
+  {
+    "id": "CO-151",
+    "name": "Dr. Madiha Ali Khan",
+    "slug": "dr-madiha-ali-khan",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "INMOL, Lahore",
+    "clinic": "INMOL, Lahore"
+  },
+  {
+    "id": "CO-106",
+    "name": "Dr. M. Abbas Ilyas",
+    "slug": "dr-m-abbas-ilyas",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "IRNUM Cancer Hospital; University Campus; Peshawar",
+    "clinic": "Habib Medical Centre; Dabgari Gardens; Peshawar"
+  },
+  {
+    "id": "CO-150",
+    "name": "Dr. Kulsoom Shaikh",
+    "slug": "dr-kulsoom-shaikh",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "KIRAN Karachi",
+    "clinic": "KIRAN Hospital, Safoora Goth, Karachi"
+  },
+  {
+    "id": "CO-080",
+    "name": "Dr. Khurshid Ahmed Khan",
+    "slug": "dr-khurshid-ahmed-khan",
+    "designation": "Assistant Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Radiation Oncology; Ibn-Zuhr Building (Basement), AKUH; Stadium Road; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-053",
+    "name": "Dr. Khurshid Ahmad Lone",
+    "slug": "dr-khurshid-ahmad-lone",
+    "designation": "Assistant Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Abass Institute of Medical Sciences; Muzaffarabad; Azad Kashmir",
+    "clinic": "Abdullah Clinic CMH road; Muzaffarabad; Azad Kashmir"
+  },
+  {
+    "id": "CO-074",
+    "name": "Dr. Khurram Shehzad",
+    "slug": "dr-khurram-shehzad",
+    "designation": "",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "King Faisal Hospital and Research centre Riyadh",
+    "clinic": ""
+  },
+  {
+    "id": "CO-041",
+    "name": "Dr. Khaliq -ur -Rehman",
+    "slug": "dr-khaliq-ur-rehman",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Queens Haematology & Oncology Centre, Castle Hill Hospital, Cottingham. HU16 5JQ United Kingdom.",
+    "clinic": ""
+  },
+  {
+    "id": "CO-047",
+    "name": "Dr. Khalil Ahmed",
+    "slug": "dr-khalil-ahmed",
+    "designation": "",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT; FCPS",
+    "hospital": "KPT / Jinnah Postgraduate Medical College; Karachi",
+    "clinic": "Sindh Medical Centre; HilalAhmir; Teen Talwar Clifton; Karachi"
+  },
+  {
+    "id": "CO-015",
+    "name": "Dr. Khalid Shabbir",
+    "slug": "dr-khalid-shabbir",
+    "designation": "Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Sheikh Zayed Hospital; Rahim Yar Khan",
+    "clinic": "Raza Hospital; Behind KFC, Jail Road; Lahore"
+  },
+  {
+    "id": "CO-165",
+    "name": "Dr. Khalid Riaz",
+    "slug": "dr-khalid-riaz",
+    "designation": "Assistant Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "King Abdulaziz Medical City",
+    "clinic": ""
+  },
+  {
+    "id": "CO-079",
+    "name": "Dr. Kaukab Jabeen",
+    "slug": "dr-kaukab-jabeen",
+    "designation": "DCMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "MCPS",
+    "hospital": "BINO Cancer Hospital; Noor Mahal road; Bahawalpur",
+    "clinic": "BINO Cancer Hospital; Noor Mahal road; Bahawalpur"
+  },
+  {
+    "id": "MO-028",
+    "name": "Dr. Kashif Shaikh",
+    "slug": "dr-kashif-shaikh",
+    "designation": "Assistant Professor",
+    "specialty": "Hematology",
+    "qualification": "MCPS; FCPS",
+    "hospital": "National Institute of Blood Disease & BMT, NIBD, Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-062",
+    "name": "Dr. Kashif Iqbal",
+    "slug": "dr-kashif-iqbal",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "NORI, Sector G-8/3, Islamabad",
+    "clinic": "NORI, Sector G-8/3, Islamabad"
+  },
+  {
+    "id": "CO-154",
+    "name": "Dr. Karim Bhutto",
+    "slug": "dr-karim-bhutto",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "SIUT, Karachi",
+    "clinic": "SIUT, Karachi"
+  },
+  {
+    "id": "CO-172",
+    "name": "Dr. Kanwal",
+    "slug": "dr-kanwal",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "NORI",
+    "clinic": ""
+  },
+  {
+    "id": "CO-168",
+    "name": "Dr. Kamran Saeed",
+    "slug": "dr-kamran-saeed-2",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Shaukat Khanum Cancer Hospital Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "CO-169",
+    "name": "Dr. Kamran Saeed",
+    "slug": "dr-kamran-saeed",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Cyber Knife JPMC",
+    "clinic": ""
+  },
+  {
+    "id": "CO-175",
+    "name": "Dr. Jawria Sadiq",
+    "slug": "dr-jawria-sadiq",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "MS RMO",
+    "hospital": "SINOR cancer Hospital, Saidu Sharif, Swat.",
+    "clinic": "SINOR Swat"
+  },
+  {
+    "id": "CO-095",
+    "name": "Dr. Jamila Shuja",
+    "slug": "dr-jamila-shuja",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "CENAR, Cancer Hospital; Near B.M.C Hospital; Brewery Road; Quetta",
+    "clinic": "Quetta"
+  },
+  {
+    "id": "CO-067",
+    "name": "Dr. Jai Parkash Oad",
+    "slug": "dr-jai-parkash-oad",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Chandica Medical College Teaching Hospital; Larkana@ SMBBM University; Larkana;",
+    "clinic": "Abassi Medical Centre; Larkana"
+  },
+  {
+    "id": "CO-137",
+    "name": "Dr. Irum Naz",
+    "slug": "dr-irum-naz",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "",
+    "hospital": "LINAR, Larkana",
+    "clinic": "Buglow No: D3, LINAR Colony, Larkana"
+  },
+  {
+    "id": "CO-042",
+    "name": "Dr. Irfan Haider",
+    "slug": "dr-irfan-haider",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Radiation Department; Shaukat Khanum Cancer Hospital; Peshawar",
+    "clinic": ""
+  },
+  {
+    "id": "CO-110",
+    "name": "Dr. Imran Abbasi",
+    "slug": "dr-imran-abbasi",
+    "designation": "Consultant Oncology",
+    "specialty": "Clinical Oncology",
+    "qualification": "MCPS",
+    "hospital": "Baqai Institute of Oncology, Nazimabad No.2, Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-136",
+    "name": "Dr. Ifrah Tabassum",
+    "slug": "dr-ifrah-tabassum",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "IRNUM Hospital, Peshawar",
+    "clinic": "1-A, Motiya Road, Central Pak Wah Cantt."
+  },
+  {
+    "id": "CO-008",
+    "name": "Dr. Humera Mahmood",
+    "slug": "dr-humera-mahmood",
+    "designation": "Consultant Oncology",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "NORI, G-8/3, Islamabad",
+    "clinic": ""
+  },
+  {
+    "id": "NM-010",
+    "name": "Dr. Hasan Raza",
+    "slug": "dr-hasan-raza",
+    "designation": "SMO",
+    "specialty": "Nuclear Medicine",
+    "qualification": "M.Sc.; FCPS",
+    "hospital": "; Atomic Energy Medical Centre / JPMC; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-032",
+    "name": "Dr. Haroon ur Rashid",
+    "slug": "dr-haroon-ur-rashid",
+    "designation": "Assistant Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT; FCPS",
+    "hospital": "D.H. Q Teaching Hospital; Sargodha",
+    "clinic": "Niazi Medical Complex; VIP Block; Club Road; Sargodha"
+  },
+  {
+    "id": "NM-020",
+    "name": "Dr. Hamid Naseer",
+    "slug": "dr-hamid-naseer",
+    "designation": "PMO",
+    "specialty": "Nuclear Medicine",
+    "qualification": "FCPS",
+    "hospital": "INMOL, Lahore",
+    "clinic": "INMOL, Lahore"
+  },
+  {
+    "id": "CO-145",
+    "name": "Dr. Hameeda Naheed",
+    "slug": "dr-hameeda-naheed",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "CENAR Quetta",
+    "clinic": "Quetta"
+  },
+  {
+    "id": "CO-126",
+    "name": "Dr. Hajera Jabeen",
+    "slug": "dr-hajera-jabeen",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "INOR, Abbottabad",
+    "clinic": "D.D.O Building’s Residence Officers colony, Lane #1, Kamra Road Attock"
+  },
+  {
+    "id": "CO-066",
+    "name": "Dr. Haider Ali",
+    "slug": "dr-haider-ali",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc",
+    "hospital": "LINAR Cancer Hospital; Larkana",
+    "clinic": ""
+  },
+  {
+    "id": "CO-057",
+    "name": "Dr. Hafeez Ullah Soomro",
+    "slug": "dr-hafeez-ullah-soomro",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "LINAR Cancer Hospital; Larkana",
+    "clinic": "Near Agha Khan Lab, VIP Road; Larkana"
+  },
+  {
+    "id": "MO-009",
+    "name": "Dr. Ghulam Haider",
+    "slug": "dr-ghulam-haider",
+    "designation": "Assistant Professor",
+    "specialty": "Medical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Department of Clinical Oncology JPMC; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-065",
+    "name": "Dr. Ghulam Asghar Chandio",
+    "slug": "dr-ghulam-asghar-chandio",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "NORI Cancer Hospital; Sakrand Road; Nawabshah",
+    "clinic": "Sagar Medical Chambers; EdhiChowk; Nawabshah"
+  },
+  {
+    "id": "CO-179",
+    "name": "Dr. Feroz Khan",
+    "slug": "dr-feroz-khan",
+    "designation": "M.O",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "NORIN, Cancer Hospital Sakrand Road, Nawabshah",
+    "clinic": "Nil"
+  },
+  {
+    "id": "CO-109",
+    "name": "Dr. Fayyaz Ahmed",
+    "slug": "dr-fayyaz-ahmed",
+    "designation": "Director Medical Sciences (Nuclear Medicine & Oncology Div.)",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "",
+    "clinic": "House No: 45, Street No: 2, Sector E-11/1, Islamabad. 44000"
+  },
+  {
+    "id": "CO-096",
+    "name": "Dr. Fayaz Hussain Mangi",
+    "slug": "dr-fayaz-hussain-mangi",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Senior Medical Officer Nuclear Institute of Medicine and Radiotherapy, NIMRA Jamshoro",
+    "clinic": "Main Doctor’ Lane Near Meezan Bank Saddar; Hyderabad"
+  },
+  {
+    "id": "MO-038",
+    "name": "Dr. Fawad Qureshi",
+    "slug": "dr-fawad-qureshi",
+    "designation": "MO",
+    "specialty": "Med Oncology",
+    "qualification": "FCPS",
+    "hospital": "DUHS Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "MO-003",
+    "name": "Dr. Fauzia Abdus Samad",
+    "slug": "dr-fauzia-abdus-samad",
+    "designation": "Assistant Professor",
+    "specialty": "Medical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Department of Oncology, Fauji Foundation Hospital, Rawalpindi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-076",
+    "name": "Dr. Farrukh Rashid",
+    "slug": "dr-farrukh-rashid",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "INMOL Hospital, Wahdit Road, Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "CO-173",
+    "name": "Dr. Faria Azhar",
+    "slug": "dr-faria-azhar",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "DINAR",
+    "clinic": "212-C, Model Town Multan"
+  },
+  {
+    "id": "CO-123",
+    "name": "Dr. Famya Abdullah",
+    "slug": "dr-famya-abdullah",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "MINAR, Multan",
+    "clinic": "Abdullah College, House No. 3D, behind Ali Market, Khan Village road, Near Naka Chowk, Gulgasht, Mutlan"
+  },
+  {
+    "id": "CO-138",
+    "name": "Dr. Ehsan ur Rehman",
+    "slug": "dr-ehsan-ur-rehman",
+    "designation": "",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Northampton General Hospital UK",
+    "clinic": "124 Becketts View Northampton NN1 5NJ United Kingdom"
+  },
+  {
+    "id": "CO-170",
+    "name": "Dr. Durrani",
+    "slug": "dr-durrani",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Faisalabad",
+    "clinic": ""
+  },
+  {
+    "id": "NM-013",
+    "name": "Dr. Dur-e-Sabih",
+    "slug": "dr-dur-e-sabih",
+    "designation": "Director",
+    "specialty": "Nuclear Medicine",
+    "qualification": "M.Sc.; MRCP",
+    "hospital": "Multan Institute of Nuclear Medicine and Radiotherapy (MINAR); Nishtar Hospital Multan",
+    "clinic": ""
+  },
+  {
+    "id": "MO-001",
+    "name": "Dr. Col. Saleem Siddiqui",
+    "slug": "dr-col-saleem-siddiqui",
+    "designation": "",
+    "specialty": "Medical Oncology",
+    "qualification": "Diplomat American Board",
+    "hospital": "Shifa International Hospital; Islamabad",
+    "clinic": ""
+  },
+  {
+    "id": "CO-009",
+    "name": "Dr. Capt. Mubashir Ali",
+    "slug": "dr-capt-mubashir-ali",
+    "designation": "Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Department of Clinical Oncology; AIMC / Jinnah Hospital; Lahore",
+    "clinic": "C-2/5 Shaikh Zayed Hospital Line 2, Lahore"
+  },
+  {
+    "id": "CO-188",
+    "name": "Dr. Bushra Ayaz",
+    "slug": "dr-bushra-ayaz",
+    "designation": "Clinical Oncologist MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "MSc. Radiation and Medical Oncology",
+    "hospital": "IRNUM, Peshawar Pakistan Code 25000",
+    "clinic": ""
+  },
+  {
+    "id": "CO-156",
+    "name": "Dr. Bilal Muhammad",
+    "slug": "dr-bilal-muhammad",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "King Sultan military medical city, Riyadh",
+    "clinic": ""
+  },
+  {
+    "id": "CO-142",
+    "name": "Dr. Bilal Mazhar Qureshi",
+    "slug": "dr-bilal-mazhar-qureshi",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "AKUH, Karachi",
+    "clinic": "79-D-2, Block-6, PECHS – Karachi – 75400"
+  },
+  {
+    "id": "CO-129",
+    "name": "Dr. Basir Muhammad",
+    "slug": "dr-basir-muhammad",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc",
+    "hospital": "BINOR, Bannu",
+    "clinic": "Village Nagoha, PO and Tehsil Barrikot; Swat"
+  },
+  {
+    "id": "CO-019",
+    "name": "Dr. Baqa Jeelani Masood",
+    "slug": "dr-baqa-jeelani-masood",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "MCPS",
+    "hospital": "Radiation Oncology, Sheikh Zayed Hospital, Rahim Yar khan",
+    "clinic": ""
+  },
+  {
+    "id": "CO-155",
+    "name": "Dr. Badar Masood",
+    "slug": "dr-badar-masood",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "BINO, Bahawalpur",
+    "clinic": "BINO, Bahawalpur"
+  },
+  {
+    "id": "MO-022",
+    "name": "Dr. Azmina T. Vali Mohd.",
+    "slug": "dr-azmina-t-vali-mohd",
+    "designation": "Consultant",
+    "specialty": "Medical Oncology",
+    "qualification": "Diplomat American Board",
+    "hospital": "AKUH, Stadium Road, Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-039",
+    "name": "Dr. Azhar Rashid",
+    "slug": "dr-azhar-rashid",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS, MSc Oncology (UK)",
+    "hospital": "NCCI, Hospital, Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-046",
+    "name": "Dr. Ayesha Anees",
+    "slug": "dr-ayesha-anees",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Oncology Department; INMOL Hospital; Wahdat Road; Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "CO-166",
+    "name": "Dr. Atif Munawar",
+    "slug": "dr-atif-munawar",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "SKMCH, Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "CO-024",
+    "name": "Dr. Asima Sohail",
+    "slug": "dr-asima-sohail",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRD; DMRT",
+    "hospital": "GINUM Cancer Hospital; Nizampur, Sialkot Road; Gujranwala",
+    "clinic": "Medical Care Hospital; Gill Road; Gujranwala"
+  },
+  {
+    "id": "CO-098",
+    "name": "Dr. Asima Luqman",
+    "slug": "dr-asima-luqman",
+    "designation": "Senior Demonstrator",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Deptt. of Community Medicine; Quaid-eAzam Medical College, Bahawalpur",
+    "clinic": ""
+  },
+  {
+    "id": "MO-015",
+    "name": "Dr. Asif Saeed",
+    "slug": "dr-asif-saeed",
+    "designation": "",
+    "specialty": "Medical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Department of Oncology; Hameed Lateef Hospital; Ferozpur road; Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "NM-025",
+    "name": "Dr. Asif Rafique",
+    "slug": "dr-asif-rafique",
+    "designation": "PMO",
+    "specialty": "Nuclear Medicine",
+    "qualification": "FCPS",
+    "hospital": "NORI, Islamabad",
+    "clinic": "NORI, Islamabad"
+  },
+  {
+    "id": "CO-143",
+    "name": "Dr. Asif Nisar",
+    "slug": "dr-asif-nisar",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "NORI, Islamabad",
+    "clinic": "House 67, Gulistan-eJinnah Colony; Near Hamza Camp; Faizabad, Rawalpindi"
+  },
+  {
+    "id": "CO-093",
+    "name": "Dr. Asif Masood",
+    "slug": "dr-asif-masood",
+    "designation": "Assistant Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Department of Radiation Oncology Shifa International Hospital; Islamabad",
+    "clinic": ""
+  },
+  {
+    "id": "NM-021",
+    "name": "Dr. Asif Jilani",
+    "slug": "dr-asif-jilani",
+    "designation": "PMO",
+    "specialty": "Nuclear Medicine",
+    "qualification": "M.Sc",
+    "hospital": "INOR, Abbotabad",
+    "clinic": "INOR, Abbotabad"
+  },
+  {
+    "id": "MO-010",
+    "name": "Dr. Asif Husain Osmani",
+    "slug": "dr-asif-husain-osmani",
+    "designation": "Consultant",
+    "specialty": "Medical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Department of Clinical Oncology; JPMC; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-064",
+    "name": "Dr. Asghar H. Asghar",
+    "slug": "dr-asghar-h-asghar",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "KIRAN Hospital, Gulzar – e -Hijri, KDA Scheme 33, Karachi",
+    "clinic": "Memon Hospital"
+  },
+  {
+    "id": "CO-128",
+    "name": "Dr. Asad Zamir",
+    "slug": "dr-asad-zamir",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc",
+    "hospital": "BINOR, Bannu",
+    "clinic": "House # D-5, Pakistan Forest Institute Colony, University of Peshawar, Campus, KPK"
+  },
+  {
+    "id": "CO-014",
+    "name": "Dr. Arif Jamshed",
+    "slug": "dr-arif-jamshed",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT; FRCR",
+    "hospital": "",
+    "clinic": "Shaukat Khanum Memorial Cancer Hospital; Lahore"
+  },
+  {
+    "id": "CO-124",
+    "name": "Dr. Areeba Niaz",
+    "slug": "dr-areeba-niaz",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "BINO, Bahawalpur",
+    "clinic": "House No. 16, Street No. 1, Chishtian Park Town"
+  },
+  {
+    "id": "CO-146",
+    "name": "Dr. Anwaar Ahmed",
+    "slug": "dr-anwaar-ahmed",
+    "designation": "",
+    "specialty": "Diagnostic Radiology",
+    "qualification": "FCPS",
+    "hospital": "NCCI, Hospital, Karachi",
+    "clinic": "100/1 depot Lines Mansfield street Saddar, Karachi"
+  },
+  {
+    "id": "CO-044",
+    "name": "Dr. Amira Shami",
+    "slug": "dr-amira-shami",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "INMOL Cancer Hospital; Wahdat Road; Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "NM-028",
+    "name": "Dr. Amir Bahadur",
+    "slug": "dr-amir-bahadur",
+    "designation": "Sr. Medical Officer (Director)",
+    "specialty": "Nuclear Medicine",
+    "qualification": "Msc (Nuclear Medicine)",
+    "hospital": "BINOR Cancer Hospital Phase-II, Township Bannu.",
+    "clinic": "BINOR"
+  },
+  {
+    "id": "CO-070",
+    "name": "Dr. Allah Rakha Adil",
+    "slug": "dr-allah-rakha-adil",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "MINAR Cancer Hospital; Nishtar Hospital; Multan",
+    "clinic": "MINAR Cancer Hospital; Nishtar Hospital; Multan"
+  },
+  {
+    "id": "CO-118",
+    "name": "Dr. Ali Waheed Goraya",
+    "slug": "dr-ali-waheed-goraya",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Mayo Hospital Lahore",
+    "clinic": "Surgi-Med Hospital Lahore"
+  },
+  {
+    "id": "NM-023",
+    "name": "Dr. Aleem Khan",
+    "slug": "dr-aleem-khan",
+    "designation": "PMO",
+    "specialty": "Nuclear Medicine",
+    "qualification": "FCPS",
+    "hospital": "NORI, Islamabad",
+    "clinic": "NORI, Islamabad"
+  },
+  {
+    "id": "MO-006",
+    "name": "Dr. Akhtar Zarin Khattak",
+    "slug": "dr-akhtar-zarin-khattak",
+    "designation": "Professor",
+    "specialty": "Hematology",
+    "qualification": "FCPS",
+    "hospital": "Peshawar Medical College / Kuwait Teaching Hospital; Jehanagirabad; Peshawar",
+    "clinic": ""
+  },
+  {
+    "id": "NM-017",
+    "name": "Dr. Akhtar Ahmed",
+    "slug": "dr-akhtar-ahmed",
+    "designation": "Director",
+    "specialty": "Nuclear Medicine",
+    "qualification": "FCPS",
+    "hospital": "KIRAN, KIRAN Karachi",
+    "clinic": "Director KIRAN KarachI"
+  },
+  {
+    "id": "CO-088",
+    "name": "Dr. Aisha Siddiqa",
+    "slug": "dr-aisha-siddiqa",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Atomic Energy Medical Centre / JPMC; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-034",
+    "name": "Dr. Ahsan Mahmood",
+    "slug": "dr-ahsan-mahmood",
+    "designation": "Col",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT, FCPS, MHPE",
+    "hospital": "Oncology Department; Combined Military Hospital; Rawalpindi",
+    "clinic": "Oncology Department; Combined Military Hospital; Rawalpindi"
+  },
+  {
+    "id": "CO-049",
+    "name": "Dr. Ahmed Nadeem Qureshi",
+    "slug": "dr-ahmed-nadeem-qureshi",
+    "designation": "Associate Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT; Ph.D.",
+    "hospital": "Head of Clinical Oncology Hematology; Deptt. of Ayub Teaching Hospital; Abbottabad",
+    "clinic": ""
+  },
+  {
+    "id": "CO-016",
+    "name": "Dr. Ahmed Nadeem Abbasi",
+    "slug": "dr-ahmed-nadeem-abbasi",
+    "designation": "Associate Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "FRCR",
+    "hospital": "Department of Oncology; Agha Khan Hospital; Stadium Road; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-029",
+    "name": "Dr. Ahmed Mateen",
+    "slug": "dr-ahmed-mateen",
+    "designation": "DCMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "MCPS",
+    "hospital": "Nuclear Medicine Oncology & Radiotherapy Institute (NORI), Henna Road, Sector G -8/3, Islamabad",
+    "clinic": "Nuclear Medicine Oncology & Radiotherapy Institute (NORI), Henna Road, Sector G-8/3, Islamabad"
+  },
+  {
+    "id": "CO-004",
+    "name": "Dr. Ahmed Ijaz Masood",
+    "slug": "dr-ahmed-ijaz-masood",
+    "designation": "Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Department of Clinical Oncology, Nishtar Medical College & Hospital, Multan",
+    "clinic": "Fatima Medical Centre, Rashid Abad Chowk, Khanewal Road,"
+  },
+  {
+    "id": "CO-045",
+    "name": "Dr. Ahmad Farooq",
+    "slug": "dr-ahmad-farooq",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "Oncology Department; INMOL Hospital; Wahdat Road; Lahore",
+    "clinic": ""
+  },
+  {
+    "id": "NM-026",
+    "name": "Dr. Adnan Saeed",
+    "slug": "dr-adnan-saeed",
+    "designation": "PMO",
+    "specialty": "Nuclear Medicine",
+    "qualification": "FCPS",
+    "hospital": "NORI, Islamabad",
+    "clinic": "NORI, Islamabad"
+  },
+  {
+    "id": "CO-081",
+    "name": "Dr. Adnan Kabir",
+    "slug": "dr-adnan-kabir",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "KIRAN Hospital; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "MO-013",
+    "name": "Dr. Adnan Abdul Jabbar",
+    "slug": "dr-adnan-abdul-jabbar",
+    "designation": "Assistant Professor",
+    "specialty": "Medical Oncology",
+    "qualification": "Ph.D.; M.D",
+    "hospital": "Medical Oncology; IbnZuhr Building (Basement), AKUH; Stadium Road; Karachi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-020",
+    "name": "Dr. Abubaker Shahid",
+    "slug": "dr-abubaker-shahid",
+    "designation": "Director; DCMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT; Ph.D.",
+    "hospital": "INMOL Hospital; Lahore",
+    "clinic": "Ittefaq Hospital; Model Town; Lahore"
+  },
+  {
+    "id": "CO-002",
+    "name": "Dr. Abrar Ahmed Javed",
+    "slug": "dr-abrar-ahmed-javed",
+    "designation": "Professor (Retired)",
+    "specialty": "Clinical Oncology",
+    "qualification": "Board in Radiotherapy (Shiraz – Iran)",
+    "hospital": "City Hospital; Peer Khursheed Colony; Multan.",
+    "clinic": "City Hospital; Peer Khursheed Colony; Multan."
+  },
+  {
+    "id": "CO-114",
+    "name": "Dr. Abne Hasan",
+    "slug": "dr-abne-hasan",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.D",
+    "hospital": "Dr. Ziauddin Hospital, Karachi",
+    "clinic": "Dr. Ziauddin Hospital, Karachi"
+  },
+  {
+    "id": "MO-021",
+    "name": "Dr. Abid Jameel",
+    "slug": "dr-abid-jameel",
+    "designation": "Professor",
+    "specialty": "Medical Oncology",
+    "qualification": "",
+    "hospital": "Postgraduate Medical Institute, Hayatabad Medical Complex; Peshawar",
+    "clinic": ""
+  },
+  {
+    "id": "CO-027",
+    "name": "Dr. Abdus Samad Syed",
+    "slug": "dr-abdus-samad-syed",
+    "designation": "Associate Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Department of Oncology, CMH, Rawalpindi",
+    "clinic": ""
+  },
+  {
+    "id": "CO-050",
+    "name": "Dr. Abdul Samad Shaikh",
+    "slug": "dr-abdul-samad-shaikh",
+    "designation": "PMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Institute of Nuclear Medicine Oncology and Radiotherapy (INOR); Abbottabad",
+    "clinic": ""
+  },
+  {
+    "id": "CO-125",
+    "name": "Dr. Abdul Rehman",
+    "slug": "dr-abdul-rehman",
+    "designation": "MO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "AEMC, Karachi",
+    "clinic": "AEMC, Karachi"
+  },
+  {
+    "id": "CO-021",
+    "name": "Dr. Abdul Mateen",
+    "slug": "dr-abdul-mateen",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Multan Institute of Nuclear Medicine and Radiotherapy (MINAR); Nishtar Hospital Multan",
+    "clinic": "Al-Khaliq Patient Care; Nishtar Road; Multan"
+  },
+  {
+    "id": "CO-199",
+    "name": "Dr. Abdul Manan",
+    "slug": "dr-abdul-manan",
+    "designation": "Sr. Medical Officer",
+    "specialty": "Clinical Oncology",
+    "qualification": "Msc (Clinical Oncology)",
+    "hospital": "",
+    "clinic": ""
+  },
+  {
+    "id": "CO-167",
+    "name": "Dr. Abdul Ghaffar Panhwer",
+    "slug": "dr-abdul-ghaffar-panhwer",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Cyberknife radiosurgery center JPMC",
+    "clinic": ""
+  },
+  {
+    "id": "MO-048",
+    "name": "Dr. Abbas Khokhar",
+    "slug": "dr-abbas-khokhar",
+    "designation": "Consultant",
+    "specialty": "Medical Oncologist",
+    "qualification": "FCPS",
+    "hospital": "Mayo Hospital, Lahore",
+    "clinic": "Mayo Hospital, Lahore"
+  },
+  {
+    "id": "MO-040",
+    "name": "Dr Ziauddin Ahmad",
+    "slug": "dr-ziauddin-ahmad",
+    "designation": "PMO",
+    "specialty": "Medical Oncology",
+    "qualification": "FCPS",
+    "hospital": "INMOL",
+    "clinic": ""
+  },
+  {
+    "id": "CO-185",
+    "name": "Dr Wajeeha Anjum",
+    "slug": "dr-wajeeha-anjum",
+    "designation": "",
+    "specialty": "MO",
+    "qualification": "Radiation Oncology",
+    "hospital": "MBBS, MSc",
+    "clinic": "INMOL"
+  },
+  {
+    "id": "MO-046",
+    "name": "Dr Umm-e-Aimen",
+    "slug": "dr-umm-e-aimen",
+    "designation": "MO",
+    "specialty": "FCPS Trainee",
+    "qualification": "Clinical hematology",
+    "hospital": "MBBS",
+    "clinic": "INMOL"
+  },
+  {
+    "id": "MO-042",
+    "name": "Dr Umair Afzal",
+    "slug": "dr-umair-afzal",
+    "designation": "Trainee FCPS",
+    "specialty": "Medical Oncology",
+    "qualification": "MBBS",
+    "hospital": "INMOL",
+    "clinic": ""
+  },
+  {
+    "id": "CO-147",
+    "name": "Dr Syeda Sara Tajammul",
+    "slug": "dr-syeda-sara-tajammul",
+    "designation": "",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Fauji Foundation Hospital Rawalpindi",
+    "clinic": "House No: 409, Street No: 18, Sector 4-A, Gauri Town, Islamabad"
+  },
+  {
+    "id": "CO-198",
+    "name": "Dr Sarah Khan",
+    "slug": "dr-sarah-khan",
+    "designation": "Consultant",
+    "specialty": "t Radiation Oncology",
+    "qualification": "MBBS, FCPS",
+    "hospital": "",
+    "clinic": "House No 9/57, Sher Shah Road, Lake View Homes, Multan Cantt"
+  },
+  {
+    "id": "CO-205",
+    "name": "Dr Sameed Hussain",
+    "slug": "dr-sameed-hussain",
+    "designation": "Asst Prof",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS, FRCR",
+    "hospital": "Radiation Oncology Dept CMH Rawalpindi",
+    "clinic": "Radiation Oncology Dept CMH Rawalpindi"
+  },
+  {
+    "id": "CO-180",
+    "name": "Dr Sadia Sadiq",
+    "slug": "dr-sadia-sadiq",
+    "designation": "Trainee FCPS",
+    "specialty": "Radiation Oncology",
+    "qualification": "MBBS",
+    "hospital": "INMOL",
+    "clinic": "INMOL"
+  },
+  {
+    "id": "MO-045",
+    "name": "Dr Rija Tariq",
+    "slug": "dr-rija-tariq",
+    "designation": "MO",
+    "specialty": "FCPS Trainee",
+    "qualification": "Clinical hematology",
+    "hospital": "MBBS",
+    "clinic": "INMOL"
+  },
+  {
+    "id": "NM-027",
+    "name": "Dr Rafia Usman",
+    "slug": "dr-rafia-usman",
+    "designation": "PMO",
+    "specialty": "Nuclear",
+    "qualification": "MSc",
+    "hospital": "INMOL",
+    "clinic": "INMOL"
+  },
+  {
+    "id": "CO-182",
+    "name": "Dr Nasrul Islam",
+    "slug": "dr-nasrul-islam",
+    "designation": "Trainee FCPS",
+    "specialty": "SMO",
+    "qualification": "Walk in clinic",
+    "hospital": "MBBS",
+    "clinic": "INMOL"
+  },
+  {
+    "id": "CO-197",
+    "name": "Dr Nagina Asmat",
+    "slug": "dr-nagina-asmat",
+    "designation": "Consultant",
+    "specialty": "Radiation Oncology",
+    "qualification": "MBBS,FCPS",
+    "hospital": "",
+    "clinic": "Villa 17, Street 1, Pearl City, Multan"
+  },
+  {
+    "id": "CO-183",
+    "name": "Dr Mussadique Ali",
+    "slug": "dr-mussadique-ali",
+    "designation": "",
+    "specialty": "MO",
+    "qualification": "Indoor Incharge",
+    "hospital": "MBBS",
+    "clinic": "INMOL"
+  },
+  {
+    "id": "CO-204",
+    "name": "Dr Muhammad Sohaib Nadeem",
+    "slug": "dr-muhammad-sohaib-nadeem",
+    "designation": "Asst Prof",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Radiation Oncology Dept CMH Rawalpindi",
+    "clinic": "Radiation Oncology Dept CMH Rawalpindi"
+  },
+  {
+    "id": "CO-210",
+    "name": "Dr Muhammad Imran Wajid",
+    "slug": "dr-muhammad-imran-wajid",
+    "designation": "Clinical Oncologist",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Radiation Oncology Dept, CMH Rawalpindi",
+    "clinic": "Radiation Oncology Dept, CMH Rawalpindi"
+  },
+  {
+    "id": "MO-041",
+    "name": "Dr Mehwish",
+    "slug": "dr-mehwish",
+    "designation": "Trainee FCPS",
+    "specialty": "Medical Oncology",
+    "qualification": "MBBS",
+    "hospital": "INMOL",
+    "clinic": "03217515797"
+  },
+  {
+    "id": "CO-186",
+    "name": "Dr Khadija Afzal",
+    "slug": "dr-khadija-afzal-2",
+    "designation": "",
+    "specialty": "MO",
+    "qualification": "Radiation Oncology",
+    "hospital": "MSc, MBBS",
+    "clinic": "INMOL"
+  },
+  {
+    "id": "CO-186",
+    "name": "Dr Khadija Afzal",
+    "slug": "dr-khadija-afzal",
+    "designation": "",
+    "specialty": "MO",
+    "qualification": "Radiation Oncology",
+    "hospital": "MSc, MBBS",
+    "clinic": "INMOL"
+  },
+  {
+    "id": "MO-044",
+    "name": "Dr Imran Abdullah",
+    "slug": "dr-imran-abdullah",
+    "designation": "MO",
+    "specialty": "Medical Oncology",
+    "qualification": "MBBS, MSc",
+    "hospital": "INMOL",
+    "clinic": "Lahore"
+  },
+  {
+    "id": "CO-181",
+    "name": "Dr Hina Rashid",
+    "slug": "dr-hina-rashid",
+    "designation": "Trainee FCPS",
+    "specialty": "Radiation Oncology",
+    "qualification": "MBBS",
+    "hospital": "INMOL",
+    "clinic": "INMOL"
+  },
+  {
+    "id": "CO-195",
+    "name": "Dr Hifza Yasmeen",
+    "slug": "dr-hifza-yasmeen",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "MBBS,FCPS",
+    "hospital": "",
+    "clinic": "House no 30 Al Noor city colony infront of Pakistan Public School, Suraj Miani road near Raza Abad Chowk, Multan .elem"
+  },
+  {
+    "id": "MO-047",
+    "name": "Dr Fatima Khanum",
+    "slug": "dr-fatima-khanum",
+    "designation": "MO",
+    "specialty": "FCPS Trainee",
+    "qualification": "Clinical hematology",
+    "hospital": "MBBS",
+    "clinic": "INMOL"
+  },
+  {
+    "id": "CO-196",
+    "name": "Dr Eram Akram",
+    "slug": "dr-eram-akram",
+    "designation": "Consultant",
+    "specialty": "Radiation Oncology",
+    "qualification": "MBBS,FCPS",
+    "hospital": "",
+    "clinic": "House No 19, Street No 1, Multan Garden near Gulshan-eMeher Colony Chungi No 6, Multan"
+  },
+  {
+    "id": "CO-153",
+    "name": "Dr Batool Shafique",
+    "slug": "dr-batool-shafique",
+    "designation": "MO",
+    "specialty": "Radiation Oncology",
+    "qualification": "MBBS, MSc",
+    "hospital": "INMOL",
+    "clinic": "INMOL"
+  },
+  {
+    "id": "CO-184",
+    "name": "Dr Aysha Ahmad",
+    "slug": "dr-aysha-ahmad",
+    "designation": "",
+    "specialty": "Trainee FCPS",
+    "qualification": "Radiation Oncology",
+    "hospital": "MBBS, DMRT",
+    "clinic": "INMOL"
+  },
+  {
+    "id": "CO-209",
+    "name": "Dr Adnan Zeb",
+    "slug": "dr-adnan-zeb",
+    "designation": "Clinical Oncologis",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Radiation Oncology Dept, CMH Rawalpindi",
+    "clinic": "Radiation Oncology Dept, CMH Rawalpindi"
+  },
+  {
+    "id": "MO-039",
+    "name": "Dr Aarif Moeen",
+    "slug": "dr-aarif-moeen",
+    "designation": "SMO",
+    "specialty": "Medical Oncology",
+    "qualification": "MBBS, MCPS(medic al oncology)",
+    "hospital": "MINAR, Nishtar, Multan",
+    "clinic": ""
+  },
+  {
+    "id": "CO-132",
+    "name": "Dr Aamir Sattar",
+    "slug": "dr-aamir-sattar",
+    "designation": "SMO",
+    "specialty": "clinical oncology",
+    "qualification": "MBBS, M.S (Radiation Oncology)",
+    "hospital": "MINAR, Nishtar, Multan",
+    "clinic": ""
+  },
+  {
+    "id": "CO-187",
+    "name": "Anam Siddique",
+    "slug": "anam-siddique",
+    "designation": "",
+    "specialty": "FCPS Trainee",
+    "qualification": "Radiotherapy",
+    "hospital": "MBBS",
+    "clinic": "INMOL"
+  },
+  {
+    "id": "CO-245",
+    "name": "Dr Abdul Qayum",
+    "slug": "dr-abdul-qayum",
+    "designation": "Medical Director and consultant oncologist",
+    "specialty": "Medical Oncology",
+    "qualification": "MCPS, MD.",
+    "hospital": "Baitul Sukoon Cancer Hospital",
+    "clinic": "Not listed"
+  },
+  {
+    "id": "CO-119",
+    "name": "Tanveer Ahmed Chatta",
+    "slug": "tanveer-ahmed-chatta",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Mayo Hospital Lahore",
+    "clinic": "Surgi-Med Hospital Lahore"
+  },
+  {
+    "id": "MO-034",
+    "name": "Sobia Tabassum",
+    "slug": "sobia-tabassum",
+    "designation": "Sr. Instructor",
+    "specialty": "Medical Oncology",
+    "qualification": "FCPS",
+    "hospital": "LNH",
+    "clinic": "Not listed"
+  },
+  {
+    "id": "CO-006",
+    "name": "Prof. Ahmed Usman",
+    "slug": "prof-ahmed-usman",
+    "designation": "Professor (Retired)",
+    "specialty": "Clinical Oncology",
+    "qualification": "DMRT",
+    "hospital": "Town House No. 6, AlSafa Appartment, Begum Ayesha Aziz Road, Muslim Abad, Karachi",
+    "clinic": "Not listed"
+  },
+  {
+    "id": "MO-035",
+    "name": "Naila Zahid",
+    "slug": "naila-zahid",
+    "designation": "Associate. Prof",
+    "specialty": "Medical Oncology",
+    "qualification": "Diplomat American Board",
+    "hospital": "LNH",
+    "clinic": "Not listed"
+  },
+  {
+    "id": "CO-035",
+    "name": "Lt. Col. Naeem Haider",
+    "slug": "lt-col-naeem-haider",
+    "designation": "Assistant Professor",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "Oncology Department; Combined Military Hospital; Rawalpindi",
+    "clinic": "Oncology Department; Combined Military Hospital; Rawalpindi"
+  },
+  {
+    "id": "MO-002",
+    "name": "Gen. Naeem Naqi",
+    "slug": "gen-naeem-naqi",
+    "designation": "Professor",
+    "specialty": "Medical Oncology",
+    "qualification": "FCPS",
+    "hospital": "CMH, Lahore",
+    "clinic": "CMH, Lahore"
+  },
+  {
+    "id": "CO-189",
+    "name": "Dr.Sana Mehmood",
+    "slug": "dr-sana-mehmood",
+    "designation": "SMO",
+    "specialty": "Radiation Oncology",
+    "qualification": "MBBS,FCPS",
+    "hospital": "AECH, NORI Hanna Road, G8/2 Islamabad",
+    "clinic": "AECH, NORI Hanna Road, G8/2 Islamabad"
+  },
+  {
+    "id": "CO-191",
+    "name": "Dr.Qandeel Malik",
+    "slug": "dr-qandeel-malik",
+    "designation": "SR",
+    "specialty": "Radiation Oncology",
+    "qualification": "MBBS,FCPS",
+    "hospital": "NORI Hanna Road, G8/2 Islamabad",
+    "clinic": "NORI Hanna Road, G8/2 Islamabad"
+  },
+  {
+    "id": "CO-193",
+    "name": "Dr.Hira Asim",
+    "slug": "dr-hira-asim",
+    "designation": "SMO",
+    "specialty": "Clinical Oncologist",
+    "qualification": "MBBS,FCPS, FRCR",
+    "hospital": "NORI Hanna Road, G8/2 Islamabad",
+    "clinic": "NORI Hanna Road, G8/2 Islamabad"
+  },
+  {
+    "id": "CO-190",
+    "name": "Dr.Asif Nisar",
+    "slug": "dr-asif-nisar-2",
+    "designation": "SMO",
+    "specialty": "Radiation Oncology",
+    "qualification": "MBBS,MS,F CPS",
+    "hospital": "NORI Hanna Road, G8/2 Islamabad",
+    "clinic": "NORI Hanna Road, G8/2 Islamabad"
+  },
+  {
+    "id": "CO-192",
+    "name": "Dr.Aisha Manan",
+    "slug": "dr-aisha-manan",
+    "designation": "MO",
+    "specialty": "Radiation Oncology",
+    "qualification": "MBBS,DMR T",
+    "hospital": "NORI Hanna Road, G8/2 Islamabad",
+    "clinic": "NORI Hanna Road, G8/2 Islamabad"
+  },
+  {
+    "id": "CO-134",
+    "name": "Dr. Zunaira Zentesh Zonjani",
+    "slug": "dr-zunaira-zentesh-zonjani",
+    "designation": "SMO",
+    "specialty": "Clinical Oncology",
+    "qualification": "M.Sc.",
+    "hospital": "GINUM, Gujranwala",
+    "clinic": "House No. 59, Street No. 40, Gunj Mughal Pura; Lahore"
+  },
+  {
+    "id": "MO-008",
+    "name": "Dr. Zia-ud-Din Ahmed",
+    "slug": "dr-zia-ud-din-ahmed",
+    "designation": "PMO",
+    "specialty": "Medical Oncology",
+    "qualification": "FCPS",
+    "hospital": "INMOL Hospital, Wahdit Road, Lahore",
+    "clinic": "Not listed"
+  },
+  {
+    "id": "CO-113",
+    "name": "Dr. Zeeshan Ahmed Alvi",
+    "slug": "dr-zeeshan-ahmed-alvi",
+    "designation": "Consultant",
+    "specialty": "Clinical Oncology",
+    "qualification": "FCPS",
+    "hospital": "CMH, Rawalpindi",
+    "clinic": "CMH, Rawalpindi"
+  }
+]
